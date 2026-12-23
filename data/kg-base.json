@@ -2,7 +2,7 @@
   "_meta": {
     "generatedFrom": "data/timeline-names.json + Canon mystères/romans",
     "generatedAt": "2026-07-17T00:00:00.000Z",
-    "updated_at": "2026-11-24T16:21:28.000Z",
+    "updated_at": "2026-12-23T14:30:00.000Z",
     "derniere_fusion": "raccord livres↔Atrium du 2026-09-23"
   },
   "entities": [
@@ -109494,7 +109494,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "gouffre",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -109542,7 +109542,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lumiere",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110046,7 +110046,7 @@
       "data": {
         "echelle": "ruine",
         "genre": "ruine",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110118,7 +110118,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "roche",
-        "km": 9.0,
+        "km": 9,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110142,7 +110142,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "recif",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110166,7 +110166,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "son",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110190,7 +110190,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lumiere",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110262,7 +110262,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "temps",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110286,7 +110286,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "son",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110310,7 +110310,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110406,7 +110406,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "temps",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110430,7 +110430,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "son",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110550,7 +110550,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "temps",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110574,7 +110574,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 40.0,
+        "km": 40,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110622,7 +110622,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -110766,7 +110766,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111006,7 +111006,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 20.0,
+        "km": 20,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111054,7 +111054,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111102,7 +111102,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111174,7 +111174,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 8.0,
+        "km": 8,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111270,7 +111270,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lumiere",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111366,7 +111366,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "temps",
-        "km": 8.0,
+        "km": 8,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111510,7 +111510,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "bete",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111534,7 +111534,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111582,7 +111582,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 9.0,
+        "km": 9,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111630,7 +111630,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "son",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111774,7 +111774,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -111870,7 +111870,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 15.0,
+        "km": 15,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -112134,7 +112134,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "pont",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -112206,7 +112206,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "son",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -112398,7 +112398,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "bete",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -112446,7 +112446,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lac",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -112614,7 +112614,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 14.0,
+        "km": 14,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -112878,7 +112878,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "bete",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -113214,7 +113214,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "temps",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -114318,7 +114318,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -114366,7 +114366,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -114390,7 +114390,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -114414,7 +114414,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "volcan",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -114486,7 +114486,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -114510,7 +114510,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -114558,7 +114558,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -114774,7 +114774,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -116886,7 +116886,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -117174,7 +117174,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lac",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -117198,7 +117198,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "gouffre",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -117318,7 +117318,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "troupeau",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -117486,7 +117486,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -117558,7 +117558,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "geyser",
-        "km": 2.0,
+        "km": 2,
         "habitants": 25,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -117726,7 +117726,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 9.0,
+        "km": 9,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -117846,7 +117846,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -117918,7 +117918,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lac",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -118014,7 +118014,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -118158,7 +118158,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -118278,7 +118278,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -118350,7 +118350,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 7.0,
+        "km": 7,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -118446,7 +118446,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -118470,7 +118470,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -118686,7 +118686,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 5.0,
+        "km": 5,
         "habitants": 3,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -118974,7 +118974,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 8.0,
+        "km": 8,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -119022,7 +119022,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "brume",
-        "km": 2.0,
+        "km": 2,
         "habitants": 110,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -119094,7 +119094,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "riviere",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -119286,7 +119286,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -119646,7 +119646,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "volcan",
-        "km": 2.0,
+        "km": 2,
         "habitants": 18,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120030,7 +120030,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "fond",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120222,7 +120222,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "bete",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120438,7 +120438,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120486,7 +120486,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lumiere",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120510,7 +120510,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "foret",
-        "km": 20.0,
+        "km": 20,
         "habitants": 30,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120534,7 +120534,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "foret",
-        "km": 8.0,
+        "km": 8,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120606,7 +120606,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "son",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120678,7 +120678,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "foret",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120822,7 +120822,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120918,7 +120918,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 9.0,
+        "km": 9,
         "habitants": 20,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120942,7 +120942,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "source",
-        "km": 3.0,
+        "km": 3,
         "habitants": 4,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -120990,7 +120990,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lumiere",
-        "km": 15.0,
+        "km": 15,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121038,7 +121038,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "roche",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121134,7 +121134,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "riviere",
-        "km": 20.0,
+        "km": 20,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121158,7 +121158,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "statue",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121254,7 +121254,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 8.0,
+        "km": 8,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121398,7 +121398,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 15.0,
+        "km": 15,
         "habitants": 40,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121614,7 +121614,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "frontiere",
-        "km": 25.0,
+        "km": 25,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121686,7 +121686,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "machine",
-        "km": 3.0,
+        "km": 3,
         "habitants": 45,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121710,7 +121710,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121830,7 +121830,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 7.0,
+        "km": 7,
         "habitants": 12,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121902,7 +121902,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 2.0,
+        "km": 2,
         "habitants": 2,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -121950,7 +121950,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "champ",
-        "km": 2.0,
+        "km": 2,
         "habitants": 60,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -124758,7 +124758,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -124830,7 +124830,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -124854,7 +124854,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lac",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -124974,7 +124974,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "temps",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125070,7 +125070,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125094,7 +125094,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125190,7 +125190,7 @@
       "data": {
         "echelle": "ruine",
         "genre": "ruine",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125214,7 +125214,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125262,7 +125262,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125286,7 +125286,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 15.0,
+        "km": 15,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125334,7 +125334,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125454,7 +125454,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125550,7 +125550,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125574,7 +125574,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125742,7 +125742,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125790,7 +125790,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125814,7 +125814,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "temps",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125886,7 +125886,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lac",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -125934,7 +125934,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126006,7 +126006,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126054,7 +126054,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "brume",
-        "km": 4.0,
+        "km": 4,
         "habitants": 2,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126150,7 +126150,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "son",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126174,7 +126174,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126198,7 +126198,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126246,7 +126246,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126366,7 +126366,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "riviere",
-        "km": 20.0,
+        "km": 20,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126462,7 +126462,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lumiere",
-        "km": 8.0,
+        "km": 8,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126534,7 +126534,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126558,7 +126558,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 10.0,
+        "km": 10,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126630,7 +126630,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126726,7 +126726,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "son",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126798,7 +126798,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "glace",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126894,7 +126894,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126918,7 +126918,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "volcan",
-        "km": 18.0,
+        "km": 18,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -126990,7 +126990,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127014,7 +127014,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127086,7 +127086,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127110,7 +127110,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127134,7 +127134,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "volcan",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127158,7 +127158,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 60.0,
+        "km": 60,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127326,7 +127326,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127398,7 +127398,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 14.0,
+        "km": 14,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127422,7 +127422,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 7.0,
+        "km": 7,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127446,7 +127446,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127662,7 +127662,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127734,7 +127734,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "montagne",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127782,7 +127782,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 5.0,
+        "km": 5,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127806,7 +127806,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 25.0,
+        "km": 25,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127830,7 +127830,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127854,7 +127854,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127878,7 +127878,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127926,7 +127926,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 30.0,
+        "km": 30,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -127974,7 +127974,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "riviere",
-        "km": 15.0,
+        "km": 15,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128022,7 +128022,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128046,7 +128046,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128142,7 +128142,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 10.0,
+        "km": 10,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128238,7 +128238,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "foret",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128286,7 +128286,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 9.0,
+        "km": 9,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128310,7 +128310,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128358,7 +128358,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "plaine",
-        "km": 20.0,
+        "km": 20,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128454,7 +128454,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "brume",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128502,7 +128502,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "rivage",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128598,7 +128598,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "rivage",
-        "km": 12.0,
+        "km": 12,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128814,7 +128814,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "riviere",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -128886,7 +128886,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "rivage",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -129054,7 +129054,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "rivage",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -135966,7 +135966,7 @@
       "data": {
         "echelle": "hameau",
         "genre": "port",
-        "km": 1.0,
+        "km": 1,
         "habitants": 310,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -137118,7 +137118,7 @@
       "data": {
         "echelle": "hameau",
         "genre": "port",
-        "km": 1.0,
+        "km": 1,
         "habitants": 380,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -140454,7 +140454,7 @@
       "data": {
         "echelle": "hameau",
         "genre": "port",
-        "km": 1.0,
+        "km": 1,
         "habitants": 300,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -149406,7 +149406,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "recif",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -149982,7 +149982,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "ile",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -150150,7 +150150,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "ile",
-        "km": 1.0,
+        "km": 1,
         "habitants": 60,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -151518,7 +151518,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "ile",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -151758,7 +151758,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "recif",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -152022,7 +152022,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "ile",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -163302,7 +163302,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "dune",
-        "km": 4.0,
+        "km": 4,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -163806,7 +163806,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "riviere",
-        "km": 6.0,
+        "km": 6,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -164622,7 +164622,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lac",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -165174,7 +165174,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "roche",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -165366,7 +165366,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -165942,7 +165942,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "brume",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -166014,7 +166014,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lac",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -166326,7 +166326,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "foret",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -166758,7 +166758,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lac",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -167142,7 +167142,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "autre",
-        "km": 2.0,
+        "km": 2,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -167430,7 +167430,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "lumiere",
-        "km": 3.0,
+        "km": 3,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -167550,7 +167550,7 @@
       "data": {
         "echelle": "lieu-dit",
         "genre": "chemin",
-        "km": 1.0,
+        "km": 1,
         "habitants": 0,
         "origine": [
           "ce qui remplit le monde, validé par l’auteur le 24/11/2026 (D232) et entré au canon le même jour (question 27)"
@@ -170611,6 +170611,920 @@
       "disclosure": "public",
       "created_at": "2026-11-24T15:04:16.000Z",
       "updated_at": "2026-11-24T15:42:19.000Z"
+    },
+    {
+      "id": "con-0169",
+      "type": "concept",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La sève de roche",
+      "summary": "En Ilthara, où la magie imprègne le sol lui-même, les racines profondes tirent de la roche une seconde nourriture. De là viennent des fruits qui éclairent, des sous-bois qui poussent dans le noir et des bêtes qui vivent de tout cela.",
+      "body": "## Ce que l'on constate\n\nUn arbre ordinaire vit d'eau et de soleil. En Ilthara, ceux dont les racines descendent assez bas prennent autre chose à la pierre. Les vergers d'Ydralis en montrent une forme douce : un filon du sol donne à leurs pommes une peau luisante. Dans les bois de Ryndor, des arbres entiers en vivent et poussent là où aucune lumière ne descend.\n\n## Ce que cela change\n\n- À l'ombre complète, une forêt peut avoir un second étage, qui éclaire au lieu de chercher le jour.\n- Les bêtes ont suivi : certaines fécondent les plantes de roche, d'autres mangent leurs fruits, d'autres encore se servent de leur lumière, ou de son absence, pour chasser.\n- Les espèces ordinaires n'ont pas disparu. Oliviers, vignes, chênes, frênes et hêtres poussent à côté.\n\n## Ce que l'on ignore\n\nPourquoi la pierre nourrit, et pourquoi plus ici qu'ailleurs, personne ne sait le dire. Les herboristes le constatent et s'en servent.",
+      "data": {
+        "cle": "seve-de-roche",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "nature": "règle de nature",
+        "portee": "Ilthara",
+        "ligne_rouge": [
+          "On ne dit jamais pourquoi la roche nourrit : aucun lien avec les Souffles, les Failles ni l'Arrachement."
+        ]
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "con-0170",
+      "type": "concept",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Les terrasses sèches de Ryndor",
+      "summary": "Versant de pierre sèche sous Ryndor, où l'été est sec et où l'eau vient de la brume du matin. Un arbre la boit, une bête la porte, un lézard garde les murs.",
+      "body": "## Ce qui manque : l'eau\n\nL'été est sec. Chaque matin, la brume monte de la vallée et se défait avant midi. Tout ce qui vit sur les terrasses s'est arrangé pour la prendre au passage.\n\n## Ce que l'on voit\n\nUn rond d'herbe verte au milieu du jaune : il y a un Boit-brume, donc de l'eau. Suivre un Puiseur y mène aussi. Couper un Boit-brume, c'est voler l'eau de tout le monde.\n\n## Qui vit de qui\n\n- Le Boit-brume prend la brume et arrose l'herbe à son pied.\n- Le Puiseur boit à ses feuilles, mange ses graines et en enterre plus qu'il n'en retrouve.\n- Le Veille-pierre chasse le Puiseur.\n- Les abeilles passent l'été sur le Tient-mur ; les chèvres taillent les arbres par le bas, tous à la même hauteur.",
+      "data": {
+        "cle": "milieu-terrasses-seches",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "nature": "milieu",
+        "region_ilthara": true,
+        "manque": "l'eau",
+        "ere": "toutes",
+        "biome_jeu": "coteaux_secs"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0017",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Boit-brume",
+      "summary": "Arbre des terrasses sèches, de cinq à neuf mètres, dont les longues feuilles d'argent peignent la brume du matin et la font goutter à leur pied. On en plante un au-dessus de chaque citerne.",
+      "body": "- Couronne large en parasol, posée sur un tronc nu ; feuilles étroites et pendantes, couvertes d'un duvet d'argent où l'eau s'accroche.\n- Sous lui, l'herbe reste verte tout l'été, en rond.\n- Un arbre adulte tient une petite citerne. L'abattre est une faute contre tous ceux qui y puisent.",
+      "data": {
+        "cle": "esp-boit-brume",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Boit-brume",
+          "pluriel": "Boit-brume"
+        },
+        "taille": {
+          "hauteur_m": [
+            5,
+            9
+          ]
+        },
+        "couleurs": [
+          "feuillage argent bleuté",
+          "écorce grise"
+        ]
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0018",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Tient-mur",
+      "summary": "Arbrisseau rampant à fleurs bleues dont les racines nouent la pierre sèche. Sans lui, les murs des terrasses s'ouvrent en quelques hivers.",
+      "body": "- Tapis de bois tors d'un mètre de haut au plus, qui retombe par-dessus le mur.\n- Il fleurit bleu au plus fort de l'été, quand tout le reste a brûlé : c'est lui qui nourrit les abeilles.\n- Qui bâtit un mur en glisse un plant entre deux pierres du rang du haut.",
+      "data": {
+        "cle": "esp-tient-mur",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Tient-mur",
+          "pluriel": "Tient-mur"
+        },
+        "taille": {
+          "hauteur_m": [
+            0.5,
+            1
+          ]
+        },
+        "couleurs": [
+          "fleurs bleues"
+        ]
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0019",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Puiseur",
+      "summary": "Petite bête sauteuse des terrasses, longue comme un avant-bras, qui lèche la brume sur les feuilles, garde l'eau dans une poche de sa gorge et la porte à son terrier, dans le mur.",
+      "body": "- Pelage sable, ventre blanc, longues oreilles roses, queue terminée par un pinceau noir ; pattes arrière de sauteur.\n- Au retour, sa gorge pleine le fait paraître deux fois plus gros.\n- Il cache des graines de Boit-brume un peu partout et les oublie : beaucoup d'arbres sont nés de lui.",
+      "data": {
+        "cle": "esp-puiseur",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Puiseur",
+          "pluriel": "Puiseurs"
+        },
+        "taille": {
+          "longueur_cm": 45
+        },
+        "regime": "graines, eau de brume"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0020",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Veille-pierre",
+      "summary": "Lézard d'un mètre soixante, couleur de calcaire, immobile des heures sur les murs des terrasses, où il chasse le Puiseur. On le laisse en paix : on dit qu'il garde les murs.",
+      "body": "- Peau grise et blanche tachée comme la pierre, crête basse, œil orange, seule partie de lui qui bouge.\n- Il ne s'éloigne guère de son mur. Un mur sans Veille-pierre est un mur où quelque chose ne va pas.",
+      "data": {
+        "cle": "esp-veille-pierre",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Veille-pierre",
+          "pluriel": "Veille-pierre"
+        },
+        "taille": {
+          "longueur_m": 1.6
+        },
+        "regime": "Puiseurs, rongeurs, œufs"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "con-0171",
+      "type": "concept",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La forêt qui s'allume",
+      "summary": "Bois des environs de Ryndor dont le sous-étage vit de la roche et s'éclaire à la nuit tombée. Quand un coin de forêt s'éteint, quelque chose y chasse.",
+      "body": "## Ce qui manque : la lumière\n\nSous les grands chênes, rien ne pousse au soleil. L'étage du dessous vit de la roche, et c'est lui qui éclaire.\n\n## Ce que l'on voit\n\nLa nuit, on marche sans torche d'un arbre à l'autre. Un coin sombre au milieu des lueurs n'est pas un hasard.\n\n## Qui vit de qui\n\n- Le Lampier tire sa lumière de la roche.\n- La Noctelle boit ses fleurs et les féconde.\n- Les cerfs et les sangliers mangent les fruits tombés et les sèment.\n- L'Éteignoir chasse les cerfs, dans le noir qu'il a fait.",
+      "data": {
+        "cle": "milieu-foret-qui-sallume",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "nature": "milieu",
+        "region_ilthara": true,
+        "manque": "la lumière",
+        "ere": "toutes",
+        "biome_jeu": "foret_temperee"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0021",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Lampier",
+      "summary": "Arbre de sous-bois, de huit à treize mètres, à l'écorce noire et aux rameaux retombants, dont les fruits s'allument d'une lueur d'ambre à la tombée du jour.",
+      "body": "- Les fruits pendent sous les feuilles basses, gros comme un œuf. Ils luisent pour appeler les papillons de nuit, et s'éteignent une fois mûrs.\n- Un fruit cueilli garde sa lueur jusqu'au matin.",
+      "data": {
+        "cle": "esp-lampier",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Lampier",
+          "pluriel": "Lampiers"
+        },
+        "taille": {
+          "hauteur_m": [
+            8,
+            13
+          ]
+        },
+        "lumiere": {
+          "couleur": "ambre",
+          "quand": "de la tombée du jour à l’aube"
+        }
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0022",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La Voûtelle",
+      "summary": "Fougère en arbre de trois à cinq mètres, dont les frondes se rejoignent et font un second plafond à hauteur d'homme.",
+      "body": "- Tronc court et fibreux, frondes en parasol, vertes toute l'année.\n- Sous les Voûtelles serrées, on avance courbé et l'on ne voit pas à dix pas. Beaucoup de bêtes y dorment le jour.",
+      "data": {
+        "cle": "esp-voutelle",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Voûtelle",
+          "pluriel": "Voûtelles"
+        },
+        "taille": {
+          "hauteur_m": [
+            3,
+            5
+          ]
+        }
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0023",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La Noctelle",
+      "summary": "Papillon de nuit de quarante-cinq centimètres d'envergure, qui va d'un Lampier à l'autre et emporte sur ses ailes une poudre qui le fait luire à son tour.",
+      "body": "- Ailes couleur de miel, tachées de points clairs qui s'allument à mesure qu'il se charge de poudre ; corps blanc et velu.\n- Il ne vole pas quand il va pleuvoir. Une nuit sans Noctelles annonce la pluie.",
+      "data": {
+        "cle": "esp-noctelle",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Noctelle",
+          "pluriel": "Noctelles"
+        },
+        "taille": {
+          "envergure_cm": 45
+        },
+        "regime": "fleurs du Lampier"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0024",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "L'Éteignoir",
+      "summary": "Grand prédateur noir, haut d'un mètre dix au garrot, qui décroche un à un les fruits des Lampiers pour se faire une zone d'ombre, puis attend dedans.",
+      "body": "- Pelage si noir qu'on n'en voit pas les reliefs, oreilles droites, yeux jaunes.\n- Il chasse seul. Il lui faut une nuit pour éteindre un bosquet, et il revient chasser au même endroit tant que les fruits n'ont pas repoussé.\n- Les forestiers ne craignent pas la nuit, mais les trous dans la lumière.",
+      "data": {
+        "cle": "esp-eteignoir",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Éteignoir",
+          "pluriel": "Éteignoirs"
+        },
+        "taille": {
+          "garrot_m": 1.1
+        },
+        "regime": "cerfs, sangliers"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "con-0172",
+      "type": "concept",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le marais qui chante",
+      "summary": "Rives et zones humides du pays de Ryndor, où l'eau monte et descend et où tout a appris à bouger : des saules qui avancent, des radeaux vivants, des joncs dont la note prévient des crues.",
+      "body": "## Ce qui manque : un sol sûr\n\nL'eau monte et descend, la rive change de place. Ce qui ne sait pas bouger ne reste pas.\n\n## Ce que l'on voit\n\nLes joncs bourdonnent au vent. Quand la note devient plus grave, l'eau monte : il est temps de partir. Et tous les saules n'en sont pas.\n\n## Qui vit de qui\n\n- Le Radeleur coupe les joncs, ce qui ouvre des chenaux.\n- Les poissons grandissent entre les échasses des Enjambe-rive.\n- Le Faux-saule pêche les poissons et prend les petits Radeleurs.\n- Les vieux radeaux pourrissent, et de nouveaux joncs y poussent.",
+      "data": {
+        "cle": "milieu-marais-qui-chante",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "nature": "milieu",
+        "region_ilthara": true,
+        "manque": "un sol sûr",
+        "ere": "toutes",
+        "biome_jeu": "rives_zones_humides"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0025",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Jonc-flûte",
+      "summary": "Roseau géant de cinq à six mètres, percé d'un trou à chaque nœud, qui bourdonne au vent. L'eau qui monte bouche les trous du bas et fait descendre la note.",
+      "body": "- Tiges jaune-vert à nœuds bruns, en touffes serrées dans l'eau peu profonde.\n- Les gens des rives connaissent la note de leur jonchaie comme on connaît une cloche. Quand elle baisse, on remonte les bêtes.",
+      "data": {
+        "cle": "esp-jonc-flute",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Jonc-flûte",
+          "pluriel": "Joncs-flûtes"
+        },
+        "taille": {
+          "hauteur_m": [
+            5,
+            6
+          ]
+        },
+        "sons": [
+          "bourdon au vent, plus grave quand l'eau monte"
+        ]
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0026",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "L'Enjambe-rive",
+      "summary": "Arbre pleureur de six à dix mètres, dressé sur des racines en échasses. Il en pousse de nouvelles vers l'eau et laisse mourir les anciennes : en un siècle, un bois entier change de rive.",
+      "body": "- Feuillage retombant vert pâle, neuf à douze échasses arquées qui sortent de l'eau.\n- Un bois d'Enjambe-rive n'est jamais tout à fait où les cartes le mettent.",
+      "data": {
+        "cle": "esp-enjambe-rive",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Enjambe-rive",
+          "pluriel": "Enjambe-rive"
+        },
+        "taille": {
+          "hauteur_m": [
+            6,
+            10
+          ]
+        },
+        "avance": "quelques mètres par génération"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0027",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Radeleur",
+      "summary": "Gros rongeur d'un mètre trente qui coupe et tresse les joncs en radeaux, y dort et y élève ses petits.",
+      "body": "- Pelage brun épais, incisives orange, queue plate.\n- Chaque famille entretient plusieurs radeaux et les déplace avec l'eau. Un vieux radeau bien tassé porte un homme.",
+      "data": {
+        "cle": "esp-radeleur",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Radeleur",
+          "pluriel": "Radeleurs"
+        },
+        "taille": {
+          "longueur_m": 1.3
+        },
+        "regime": "joncs, écorces"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0028",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Faux-saule",
+      "summary": "Échassier de deux mètres soixante dont les plumes pendent comme des feuilles. Il se tient parmi les Enjambe-rive, immobile, et pêche ce qui passe.",
+      "body": "- Plumage vert pâle et retombant, pattes couleur d'écorce, long bec brun.\n- On en voit rarement un ; on en remarque plutôt un arbre de trop.",
+      "data": {
+        "cle": "esp-faux-saule",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Faux-saule",
+          "pluriel": "Faux-saules"
+        },
+        "taille": {
+          "hauteur_m": 2.6
+        },
+        "regime": "poissons, petits Radeleurs"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "con-0173",
+      "type": "concept",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Les crêtes qui roulent",
+      "summary": "Hautes pentes au-dessus de Ryndor, où le vent emporte tout et où les plantes s'en servent pour voyager : à l'automne, des centaines de boules rousses dévalent vers les terrasses.",
+      "body": "## Ce qui manque : un abri\n\nRien n'arrête le vent. Les plantes ont cessé de lui résister.\n\n## Ce que l'on voit\n\nUn jour d'automne, des centaines de boules rousses descendent la montagne en roulant. Et si une pierre tombe du ciel, on lève la tête : elle ne vient pas de la falaise.\n\n## Qui vit de qui\n\n- Le Roule-crête nourrit les Cardeurs tout l'été.\n- Les Cardeurs remontent ses graines dans leur laine.\n- Le Jette-pierre chasse les Cardeurs et les chèvres.\n- Les boules échouées servent de petit bois aux gens des terrasses.",
+      "data": {
+        "cle": "milieu-cretes-qui-roulent",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "nature": "milieu",
+        "region_ilthara": true,
+        "manque": "un abri",
+        "ere": "toutes",
+        "biome_jeu": "etage_sommital"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0029",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Roule-crête",
+      "summary": "Buisson rond d'un mètre quarante à deux mètres soixante qui, à l'automne, casse au ras du sol et dévale la montagne en semant ses graines.",
+      "body": "- Vert l'été, roux et sec à la fin de la saison ; ses rameaux se referment en boule.\n- Sur les sentiers, on se range quand ils passent. Une boule pèse peu, mais elles arrivent en nombre.",
+      "data": {
+        "cle": "esp-roule-crete",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Roule-crête",
+          "pluriel": "Roule-crêtes"
+        },
+        "taille": {
+          "diametre_m": [
+            1.4,
+            2.6
+          ]
+        },
+        "saison": "dévale en automne"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0030",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Cardeur",
+      "summary": "Bouquetin des crêtes à longue laine blanche et grandes cornes courbes. Sa laine reste accrochée aux buissons, où on la récolte sans jamais l'attraper.",
+      "body": "- Un mètre soixante avec les cornes, pattes et barbe brunes.\n- La laine des buissons est la meilleure du pays : le vent l'a déjà peignée.",
+      "data": {
+        "cle": "esp-cardeur",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Cardeur",
+          "pluriel": "Cardeurs"
+        },
+        "taille": {
+          "hauteur_avec_cornes_m": 1.6
+        },
+        "regime": "herbe, Roule-crêtes"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0031",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Jette-pierre",
+      "summary": "Rapace de trois mètres vingt d'envergure, à tête blanche, qui lâche des pierres sur les troupeaux pour les affoler et prend la bête qui tombe.",
+      "body": "- Il choisit ses pierres, grosses comme le poing, et revient aux mêmes éboulis.\n- Les chevriers comptent les chutes : une pierre, on regarde en l'air ; deux, on rassemble.",
+      "data": {
+        "cle": "esp-jette-pierre",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Jette-pierre",
+          "pluriel": "Jette-pierre"
+        },
+        "taille": {
+          "envergure_m": 3.2
+        },
+        "regime": "chèvres, Cardeurs"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "con-0174",
+      "type": "concept",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La forêt où le feu est la pluie",
+      "summary": "La forêt ignifuge d'Elyndor vue par ce qui y vit : le souffle des dragons y ramène la vie comme la pluie ailleurs. Graines qui n'ouvrent qu'au feu, bêtes de cendre, rapace qui porte les braises.",
+      "body": "## Ce que l'on attend : le feu\n\nAilleurs, on attend la pluie. Ici, après des siècles de souffle de dragon, tout attend le feu.\n\n## Ce que l'on voit\n\nLe sous-bois est gris de cendre. Un dragon passe, et trois jours plus tard le sol est orange. Le dragon ne détruit pas la forêt, il la cultive.\n\n## Qui vit de qui\n\n- Le dragon brûle, et la cendre nourrit le sol.\n- La Rougeveille et l'herbe sortent les premières.\n- Le Cendrin les broute.\n- Le Porte-braise étend le feu et mange ce qui s'enfuit.",
+      "data": {
+        "cle": "milieu-foret-de-feu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "nature": "milieu",
+        "region_ilthara": true,
+        "manque": "le feu",
+        "ere": "toutes",
+        "ligne_rouge": [
+          "Les flammes blanc-bleu venues de la terre, dans l'histoire de Nella, sont un autre feu : ce milieu ne les explique pas."
+        ]
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0032",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "L'arbre noir d'Elyndor",
+      "summary": "Colonne de vingt-six à quarante-deux mètres à l'écorce noire et épaisse, durcie par le souffle des dragons, qui porte ses feuilles rouges hors d'atteinte des flammes. Son bois noir fait les navires et les instruments.",
+      "body": "- Tronc nu sur les deux tiers, évasé au pied ; petite couronne rouge sombre tout en haut.\n- Ses branches basses tombent d'elles-mêmes avant de pouvoir porter le feu à la cime.",
+      "data": {
+        "cle": "esp-arbre-noir",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "arbre noir",
+          "pluriel": "arbres noirs"
+        },
+        "taille": {
+          "hauteur_m": [
+            26,
+            42
+          ]
+        },
+        "couleurs": [
+          "écorce noire",
+          "feuilles rouges"
+        ]
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0033",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La Rougeveille",
+      "summary": "Buisson d'un mètre, orange vif, dont les graines dorment des années dans la cendre. Seul le feu les ouvre.",
+      "body": "- Il sort dans les trois jours qui suivent le feu, fleurit en deux semaines et disparaît dans l'année.\n- À Elyndor, un sol orange veut dire qu'un dragon est passé.",
+      "data": {
+        "cle": "esp-rougeveille",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Rougeveille",
+          "pluriel": "Rougeveilles"
+        },
+        "taille": {
+          "hauteur_m": 1
+        },
+        "couleurs": [
+          "orange"
+        ]
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0034",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Cendrin",
+      "summary": "Bête trapue d'un mètre au garrot, au dos couvert de grandes écailles pâles, qui se roule dans la cendre chaude pour tuer ses parasites et broute les premières pousses.",
+      "body": "- Pattes courtes et noires, mufle bas, deux courtes défenses.\n- Il marche vers la fumée quand toutes les autres bêtes la fuient.",
+      "data": {
+        "cle": "esp-cendrin",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Cendrin",
+          "pluriel": "Cendrins"
+        },
+        "taille": {
+          "garrot_m": 1
+        },
+        "regime": "herbe et pousses après le feu"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0035",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le Porte-braise",
+      "summary": "Rapace noir à tête rousse, d'un mètre soixante d'envergure, qui emporte une branche en feu et la lâche plus loin pour faire sortir ses proies.",
+      "body": "- Il guette les dragons et arrive avant que les flammes ne retombent.\n- Les bûcherons d'Elyndor lui doivent des forêts neuves et quelques toits.",
+      "data": {
+        "cle": "esp-porte-braise",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Porte-braise",
+          "pluriel": "Porte-braise"
+        },
+        "taille": {
+          "envergure_m": 1.6
+        },
+        "regime": "petites bêtes que le feu chasse"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "con-0175",
+      "type": "concept",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "Le dessous des échouées",
+      "summary": "Le dessous des îles échouées de Lysoria, où la vie s'est installée la tête en bas : rideaux de quarante mètres qui boivent les nuages, bêtes qui ne voient jamais le dessus, graines qui dérivent d'île en île.",
+      "body": "## Ce qui manque : le sol\n\nLe dessus des échouées est maigre et battu par le vent. Le dessous est à l'abri, trempé de nuages. C'est là que l'on vit.\n\n## Ce que l'on voit\n\nOn arrive par le dessous. Les rideaux cachent des passages, une graine grosse comme un melon s'accroche à la manche, et le troupeau de Nuélaines passe au loin.\n\n## Qui vit de qui\n\n- La Barbe-d'île boit les nuages, et l'eau remonte jusqu'à l'île.\n- La Pendeloque broute les rideaux.\n- La Nuélaine avale des Volegraines ; d'autres s'accrochent à sa toison et changent d'île.\n- Les Attendeurs suivent les Nuélaines affaiblies.",
+      "data": {
+        "cle": "milieu-jardin-a-lenvers",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "nature": "milieu",
+        "region_ilthara": false,
+        "manque": "le sol",
+        "ere": "toutes",
+        "ligne_rouge": [
+          "Aucune lueur ni aucun son venu de la pierre ; les plantes pendent par leur poids, sans rien d’anormal."
+        ]
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0036",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La Barbe-d'île",
+      "summary": "Rideaux de lianes argentées qui pendent sous les îles échouées, longs de quarante mètres parfois, et boivent les nuages.",
+      "body": "- L'eau prise aux nuages remonte le long des tiges jusqu'à la roche ; les cascades des échouées en vivent en partie.\n- Les ermites du Grand Dos en tressent leurs cordes.",
+      "data": {
+        "cle": "esp-barbe-dile",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Barbe-d'île",
+          "pluriel": "Barbes-d'île"
+        },
+        "taille": {
+          "longueur_m": [
+            4,
+            40
+          ]
+        }
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0037",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La Volegraine",
+      "summary": "Graine de la Barbe-d'île, portée par une bulle d'air léger de trente-cinq centimètres, qui dérive d'une île à l'autre.",
+      "body": "- Une bulle jaune pâle à nervures brunes, une graine sombre dessous, une houppe de soie qui s'accroche à tout ce qu'elle touche.\n- Percée, elle tombe comme une pierre. Les enfants d'ermites les lestent d'un caillou pour les garder.",
+      "data": {
+        "cle": "esp-volegraine",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Volegraine",
+          "pluriel": "Volegraines"
+        },
+        "taille": {
+          "diametre_cm": 35
+        }
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "esp-0038",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "public",
+      "created_at": "2026-12-23T14:30:00.000Z",
+      "name": "La Pendeloque",
+      "summary": "Bête lente d'un mètre quarante, au long pelage vert de mousse, qui vit la tête en bas sous les îles échouées et ne voit jamais le dessus.",
+      "body": "- Quatre longs bras à crochets, face pâle, pelage où poussent des mousses.\n- Elle change de rideau quand le sien est brouté, et met une journée à le faire.",
+      "data": {
+        "cle": "esp-pendeloque",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "tout me va c'est super",
+          "demande": "d8d6ba7a6"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Pendeloque",
+          "pluriel": "Pendeloques"
+        },
+        "taille": {
+          "longueur_m": 1.4
+        },
+        "regime": "Barbe-d'île"
+      },
+      "updated_at": "2026-12-23T14:30:00.000Z"
     }
   ],
   "facts": [
@@ -345449,6 +346363,816 @@
       "end_year": null,
       "label": null,
       "data": null,
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9934",
+      "rel_type": "lie-a",
+      "from_id": "con-0169",
+      "to_id": "lie-0010",
+      "start_year": null,
+      "end_year": null,
+      "label": "la magie y imprègne le sol lui-même",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9935",
+      "rel_type": "lie-a",
+      "from_id": "con-0169",
+      "to_id": "lie-0864",
+      "start_year": null,
+      "end_year": null,
+      "label": "les pommes luisantes et leur filon",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9936",
+      "rel_type": "lie-a",
+      "from_id": "con-0169",
+      "to_id": "lie-0147",
+      "start_year": null,
+      "end_year": null,
+      "label": "un autre sol minéral qui passe dans les fruits, hors d'Ilthara",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9937",
+      "rel_type": "lie-a",
+      "from_id": "con-0170",
+      "to_id": "con-0169",
+      "start_year": null,
+      "end_year": null,
+      "label": "un des milieux où la roche nourrit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9938",
+      "rel_type": "lie-a",
+      "from_id": "con-0170",
+      "to_id": "lie-0683",
+      "start_year": null,
+      "end_year": null,
+      "label": "les terrasses sous la ville",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9939",
+      "rel_type": "lie-a",
+      "from_id": "esp-0017",
+      "to_id": "con-0170",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9940",
+      "rel_type": "lie-a",
+      "from_id": "esp-0018",
+      "to_id": "con-0170",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9941",
+      "rel_type": "lie-a",
+      "from_id": "esp-0019",
+      "to_id": "con-0170",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9942",
+      "rel_type": "lie-a",
+      "from_id": "esp-0020",
+      "to_id": "con-0170",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9943",
+      "rel_type": "lie-a",
+      "from_id": "esp-0019",
+      "to_id": "esp-0017",
+      "start_year": null,
+      "end_year": null,
+      "label": "boit à ses feuilles, sème ses graines",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9944",
+      "rel_type": "lie-a",
+      "from_id": "esp-0020",
+      "to_id": "esp-0019",
+      "start_year": null,
+      "end_year": null,
+      "label": "le chasse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9945",
+      "rel_type": "lie-a",
+      "from_id": "con-0171",
+      "to_id": "con-0169",
+      "start_year": null,
+      "end_year": null,
+      "label": "un des milieux où la roche nourrit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9946",
+      "rel_type": "lie-a",
+      "from_id": "con-0171",
+      "to_id": "lie-0683",
+      "start_year": null,
+      "end_year": null,
+      "label": "les bois des environs",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9947",
+      "rel_type": "lie-a",
+      "from_id": "esp-0021",
+      "to_id": "con-0171",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9948",
+      "rel_type": "lie-a",
+      "from_id": "esp-0022",
+      "to_id": "con-0171",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9949",
+      "rel_type": "lie-a",
+      "from_id": "esp-0023",
+      "to_id": "con-0171",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9950",
+      "rel_type": "lie-a",
+      "from_id": "esp-0024",
+      "to_id": "con-0171",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9951",
+      "rel_type": "lie-a",
+      "from_id": "esp-0023",
+      "to_id": "esp-0021",
+      "start_year": null,
+      "end_year": null,
+      "label": "boit ses fleurs et les féconde",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9952",
+      "rel_type": "lie-a",
+      "from_id": "esp-0024",
+      "to_id": "esp-0021",
+      "start_year": null,
+      "end_year": null,
+      "label": "éteint ses fruits pour chasser dans le noir",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9953",
+      "rel_type": "lie-a",
+      "from_id": "con-0172",
+      "to_id": "con-0169",
+      "start_year": null,
+      "end_year": null,
+      "label": "un des milieux où la roche nourrit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9954",
+      "rel_type": "lie-a",
+      "from_id": "con-0172",
+      "to_id": "lie-0683",
+      "start_year": null,
+      "end_year": null,
+      "label": "les rives et zones humides du pays",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9955",
+      "rel_type": "lie-a",
+      "from_id": "esp-0025",
+      "to_id": "con-0172",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9956",
+      "rel_type": "lie-a",
+      "from_id": "esp-0026",
+      "to_id": "con-0172",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9957",
+      "rel_type": "lie-a",
+      "from_id": "esp-0027",
+      "to_id": "con-0172",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9958",
+      "rel_type": "lie-a",
+      "from_id": "esp-0028",
+      "to_id": "con-0172",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9959",
+      "rel_type": "lie-a",
+      "from_id": "esp-0027",
+      "to_id": "esp-0025",
+      "start_year": null,
+      "end_year": null,
+      "label": "coupe et tresse ses tiges",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9960",
+      "rel_type": "lie-a",
+      "from_id": "esp-0028",
+      "to_id": "esp-0026",
+      "start_year": null,
+      "end_year": null,
+      "label": "se cache parmi eux",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9961",
+      "rel_type": "lie-a",
+      "from_id": "esp-0028",
+      "to_id": "esp-0027",
+      "start_year": null,
+      "end_year": null,
+      "label": "prend les petits",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9962",
+      "rel_type": "lie-a",
+      "from_id": "con-0173",
+      "to_id": "con-0169",
+      "start_year": null,
+      "end_year": null,
+      "label": "un des milieux où la roche nourrit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9963",
+      "rel_type": "lie-a",
+      "from_id": "con-0173",
+      "to_id": "lie-0683",
+      "start_year": null,
+      "end_year": null,
+      "label": "la montagne au-dessus de la ville",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9964",
+      "rel_type": "lie-a",
+      "from_id": "esp-0029",
+      "to_id": "con-0173",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9965",
+      "rel_type": "lie-a",
+      "from_id": "esp-0030",
+      "to_id": "con-0173",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9966",
+      "rel_type": "lie-a",
+      "from_id": "esp-0031",
+      "to_id": "con-0173",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9967",
+      "rel_type": "lie-a",
+      "from_id": "esp-0030",
+      "to_id": "esp-0029",
+      "start_year": null,
+      "end_year": null,
+      "label": "le broute l'été et remonte ses graines",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9968",
+      "rel_type": "lie-a",
+      "from_id": "esp-0031",
+      "to_id": "esp-0030",
+      "start_year": null,
+      "end_year": null,
+      "label": "le chasse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9969",
+      "rel_type": "lie-a",
+      "from_id": "con-0174",
+      "to_id": "con-0169",
+      "start_year": null,
+      "end_year": null,
+      "label": "un des milieux où la roche nourrit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9970",
+      "rel_type": "lie-a",
+      "from_id": "con-0174",
+      "to_id": "lie-0734",
+      "start_year": null,
+      "end_year": null,
+      "label": "la forêt autour du village",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9971",
+      "rel_type": "lie-a",
+      "from_id": "con-0174",
+      "to_id": "esp-0008",
+      "start_year": null,
+      "end_year": null,
+      "label": "leur souffle est la pluie de cette forêt",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9972",
+      "rel_type": "lie-a",
+      "from_id": "esp-0032",
+      "to_id": "con-0174",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9973",
+      "rel_type": "lie-a",
+      "from_id": "esp-0033",
+      "to_id": "con-0174",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9974",
+      "rel_type": "lie-a",
+      "from_id": "esp-0034",
+      "to_id": "con-0174",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9975",
+      "rel_type": "lie-a",
+      "from_id": "esp-0035",
+      "to_id": "con-0174",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9976",
+      "rel_type": "lie-a",
+      "from_id": "esp-0034",
+      "to_id": "esp-0033",
+      "start_year": null,
+      "end_year": null,
+      "label": "broute ses premières pousses",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9977",
+      "rel_type": "lie-a",
+      "from_id": "esp-0035",
+      "to_id": "esp-0033",
+      "start_year": null,
+      "end_year": null,
+      "label": "l'éveille en étendant le feu",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9978",
+      "rel_type": "lie-a",
+      "from_id": "con-0175",
+      "to_id": "lie-1074",
+      "start_year": null,
+      "end_year": null,
+      "label": "le dessous de ces îles",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9979",
+      "rel_type": "lie-a",
+      "from_id": "con-0175",
+      "to_id": "con-0168",
+      "start_year": null,
+      "end_year": null,
+      "label": "rideaux et racines sous l'île",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9980",
+      "rel_type": "lie-a",
+      "from_id": "con-0175",
+      "to_id": "esp-0014",
+      "start_year": null,
+      "end_year": null,
+      "label": "avale les Volegraines et les sème",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9981",
+      "rel_type": "lie-a",
+      "from_id": "con-0175",
+      "to_id": "esp-0016",
+      "start_year": null,
+      "end_year": null,
+      "label": "suivent les Nuélaines affaiblies",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9982",
+      "rel_type": "lie-a",
+      "from_id": "esp-0036",
+      "to_id": "con-0175",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9983",
+      "rel_type": "lie-a",
+      "from_id": "esp-0037",
+      "to_id": "con-0175",
+      "start_year": null,
+      "end_year": null,
+      "label": "y pousse",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9984",
+      "rel_type": "lie-a",
+      "from_id": "esp-0038",
+      "to_id": "con-0175",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9985",
+      "rel_type": "lie-a",
+      "from_id": "esp-0038",
+      "to_id": "esp-0036",
+      "start_year": null,
+      "end_year": null,
+      "label": "la broute",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9986",
+      "rel_type": "lie-a",
+      "from_id": "esp-0037",
+      "to_id": "esp-0036",
+      "start_year": null,
+      "end_year": null,
+      "label": "en est la graine",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9987",
+      "rel_type": "lie-a",
+      "from_id": "esp-0014",
+      "to_id": "esp-0037",
+      "start_year": null,
+      "end_year": null,
+      "label": "les avale et les sème",
+      "data": {
+        "statut": "validé",
+        "demande": "d8d6ba7a6"
+      },
       "source_id": null,
       "status": "canon"
     }
