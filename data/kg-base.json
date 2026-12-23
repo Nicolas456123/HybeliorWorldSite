@@ -2,7 +2,7 @@
   "_meta": {
     "generatedFrom": "data/timeline-names.json + Canon mystères/romans",
     "generatedAt": "2026-07-17T00:00:00.000Z",
-    "updated_at": "2026-12-23T14:30:00.000Z",
+    "updated_at": "2026-12-23T15:10:00.000Z",
     "derniere_fusion": "raccord livres↔Atrium du 2026-09-23"
   },
   "entities": [
@@ -171525,6 +171525,3376 @@
         "regime": "Barbe-d'île"
       },
       "updated_at": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "id": "lie-3637",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "lieu",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Les mondes du dessous",
+      "summary": "Sept mondes entiers, l'un sous l'autre, chacun avec sa roche, sa lumière, son climat et ses créatures. Des gouffres, des failles et des descentes les relient ; le dernier est un monde secret.",
+      "body": "Sous la surface d'Hybélior, la roche n'est pas pleine. Elle contient sept mondes, de plus en plus profonds et de plus en plus cachés. Chacun est un pays entier, avec son écosystème, et non une simple grotte.\n\n- On descend de l'un à l'autre : chaque descente débouche dans le monde suivant.\n- Ce n'est pas l'Oumbrakh, qui est une autre dimension : le dessous est dans la roche même d'Hybélior.",
+      "data": {
+        "cle": "lie-mondes-du-dessous",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "decisions": [
+          "D252",
+          "D262",
+          "D265",
+          "D468"
+        ],
+        "ligne_rouge": [
+          "Aucun lien avec le Panghor, la Profondeur Première ni « le dessous » des vieux textes (que-0011) : le mystère reste entier."
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "lie-3638",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "lieu",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Kindiro",
+      "summary": "Premier monde du dessous, à huit kilomètres et demi sous la surface : un pays de calcaire, frais et humide, sous une voûte de deux à trois kilomètres.",
+      "body": "- **Roche** : calcaire.\n- **Lumière** : lueurs rares, cristaux, puits de jour lointains.\n- **Climat** : frais (11 à 14 °C), humide, courants d’air entre les puits.\n- **Vie** : chauves-souris, champignons pâles, poissons aveugles des nappes.\n- **Habitants** : mineurs et ermites, postes de garde, ruines de caravanes ; et le peuple des Kiluvi.\n- **Ce qu'on y traverse** : karst et gouffres, nappes et lacs aveugles, galeries fossiles et ossuaires, puits de jour et racines pendantes, mines et postes abandonnés.\n- **Ses paysages** : forêts de mousses, prairies pâles, champs de cristaux, cavernes de givre, toundra de lichens, bois aveugles, jardins des lueurs.",
+      "data": {
+        "cle": "lie-dessous-c1",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "niveau_du_dessous": 1,
+        "couche": "c1",
+        "profondeur_km": 8.5,
+        "decisions": [
+          "D252",
+          "D262",
+          "D265",
+          "D468"
+        ],
+        "biomes": [
+          "Forêts de mousses",
+          "Prairies pâles",
+          "Champs de cristaux",
+          "Cavernes de givre",
+          "Toundra de lichens",
+          "Bois aveugles",
+          "Jardins des lueurs"
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "lie-3639",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "lieu",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Kindi Rital",
+      "summary": "Deuxième monde du dessous, à dix-sept kilomètres : basalte tiède et sec, voûtes couvertes de vers luisants, mousses rouges.",
+      "body": "- **Roche** : basalte.\n- **Lumière** : vers luisants en voûtes, lueurs de lave au loin.\n- **Climat** : tiède (18 à 24 °C), sec, vapeurs dans les failles.\n- **Vie** : insectes géants, reptiles aveugles, mousses rouges.\n- **Habitants** : fondeurs et nomades du dessous ; et le peuple des Ilmuru.\n- **Ce qu'on y traverse** : voûtes aux vers luisants, tubes de lave refroidis, champs de mousses rouges, failles à fumerolles, galeries des fondeurs.",
+      "data": {
+        "cle": "lie-dessous-c2",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "niveau_du_dessous": 2,
+        "couche": "c2",
+        "profondeur_km": 17,
+        "decisions": [
+          "D252",
+          "D262",
+          "D265",
+          "D468"
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "lie-3640",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "lieu",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Kinruzu",
+      "summary": "Troisième monde du dessous, à quarante et un kilomètres : granit chaud et brumeux, éclairé par des forêts de champignons.",
+      "body": "- **Roche** : granit.\n- **Lumière** : forêts de champignons luminescents.\n- **Climat** : chaud et humide (26 à 30 °C), brumes, pluies de condensation.\n- **Vie** : champignons-arbres, troupeaux de bêtes pâles, prédateurs de caverne.\n- **Habitants** : les Hushtumo, dans des cités de pierre taillée.\n- **Ce qu'on y traverse** : forêt de champignons-arbres, brumes et pluies de condensation, marais de spores, cités de pierre taillée, prairies pâles.",
+      "data": {
+        "cle": "lie-dessous-c3",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "niveau_du_dessous": 3,
+        "couche": "c3",
+        "profondeur_km": 41,
+        "decisions": [
+          "D252",
+          "D262",
+          "D265",
+          "D468"
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "lie-3641",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "lieu",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Maldazo",
+      "summary": "Quatrième monde du dessous, à cinquante-huit kilomètres : marbre noir, air lourd, cités anciennes à demi vivantes que des phares de cristal éclairent.",
+      "body": "- **Roche** : marbre noir.\n- **Lumière** : phares de cristal allumés par les anciens.\n- **Climat** : chaud (32 à 38 °C), air lourd.\n- **Vie** : faune de ruines, gardiens mécaniques.\n- **Habitants** : cités anciennes à demi vivantes, caravanes de la nuit ; et le peuple des Uldamo.\n- **Ce qu'on y traverse** : avenues et phares de cristal, nécropoles, ateliers mécaniques éteints, jardins noirs, citernes et canaux noirs.",
+      "data": {
+        "cle": "lie-dessous-c4",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "niveau_du_dessous": 4,
+        "couche": "c4",
+        "profondeur_km": 58,
+        "decisions": [
+          "D252",
+          "D262",
+          "D265",
+          "D468"
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "lie-3642",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "lieu",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Tilmi Bardum",
+      "summary": "Cinquième monde du dessous, à quatre-vingt-douze kilomètres : des mers closes et phosphorescentes sous des orages de vapeur.",
+      "body": "- **Roche** : gneiss.\n- **Lumière** : mers souterraines phosphorescentes.\n- **Climat** : étouffant (40 à 55 °C), orages de vapeur.\n- **Vie** : grandes bêtes marines, oiseaux des cavernes.\n- **Habitants** : les Sentiba, marins des ports, sur les mers closes.\n- **Ce qu'on y traverse** : mers closes phosphorescentes, rivages lumineux, falaises à nids, orages de vapeur, ports du dessous.",
+      "data": {
+        "cle": "lie-dessous-c5",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "niveau_du_dessous": 5,
+        "couche": "c5",
+        "profondeur_km": 92,
+        "decisions": [
+          "D252",
+          "D262",
+          "D265",
+          "D468"
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "lie-3643",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "lieu",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Rabiga",
+      "summary": "Sixième monde du dessous, à cent vingt et un kilomètres : obsidienne et fleuves de magma, une chaleur que peu de vivants supportent.",
+      "body": "- **Roche** : obsidienne.\n- **Lumière** : fleuves de magma, géodes incandescentes.\n- **Climat** : brûlant (60 °C et plus), pression forte.\n- **Vie** : êtres de pierre et de feu.\n- **Habitants** : les Kremev, forgerons des profondeurs.\n- **Ce qu'on y traverse** : fleuves de magma, géodes incandescentes, forges profondes, plaines d'obsidienne, cheminées et colonnes de pierre.",
+      "data": {
+        "cle": "lie-dessous-c6",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "niveau_du_dessous": 6,
+        "couche": "c6",
+        "profondeur_km": 121,
+        "decisions": [
+          "D252",
+          "D262",
+          "D265",
+          "D468"
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "lie-3644",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "lieu",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Kindi Gudal",
+      "summary": "Septième et dernier monde du dessous, à cent soixante-huit kilomètres : un pays doux et clair sous un ciel de cristal, que presque personne ne connaît.",
+      "body": "- **Roche** : cristal profond.\n- **Lumière** : ciel de cristal, jour propre.\n- **Climat** : doux, étrangement stable.\n- **Vie** : un monde à part entière, forêts et plaines sous un ciel de roche.\n- **Habitants** : un peuple isolé depuis les premiers âges ; et le peuple des Aruvandi.\n- **Ce qu'on y traverse** : ciel de cristal, forêts claires sous la voûte, plaines claires, lacs intimes, hautes roches.",
+      "data": {
+        "cle": "lie-dessous-c7",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "niveau_du_dessous": 7,
+        "couche": "c7",
+        "profondeur_km": 168,
+        "decisions": [
+          "D252",
+          "D262",
+          "D265",
+          "D468"
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0039",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Tilvu",
+      "summary": "Colonie pâle des puits de jour, dont le guano nourrit champignons et insectes de Kindiro.",
+      "body": "- Colonies suspendues le jour, nuées au crépuscule des puits de jour ; fuit la lumière vive.\n- **Taille** : envergure 40 cm.\n- **Où** : Kindiro et Kindi Rital (puits de jour et racines pendantes, karst et gouffres).",
+      "data": {
+        "cle": "esp-dessous-tilvu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Tilvu",
+          "appellation": "Chauve-souris des puits"
+        },
+        "taille_dite": "envergure 40 cm",
+        "mondes": [
+          "c1",
+          "c2"
+        ],
+        "bestiaire": "dessous_tilvu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0040",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Nuvuli",
+      "summary": "Poisson translucide des nappes, base de nourriture des mineurs et des ermites.",
+      "body": "- Bancs lents qui sentent les passants à la vibration ; la lumière les fait fuir.\n- **Taille** : 15 à 20 cm.\n- **Où** : Kindiro (nappes et lacs aveugles).",
+      "data": {
+        "cle": "esp-dessous-nuvuli",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Nuvuli",
+          "appellation": "Poisson aveugle des nappes"
+        },
+        "taille_dite": "15 à 20 cm",
+        "mondes": [
+          "c1"
+        ],
+        "bestiaire": "dessous_nuvuli"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0041",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Sikdu",
+      "summary": "Insecte bondissant et pâle, dont le chant sert de repère sonore dans le noir.",
+      "body": "- Troupeaux bondissants dans les galeries ; première proie de presque tous les prédateurs de Kindiro.\n- **Taille** : 25 cm, pattes arrière hautes.\n- **Où** : Kindiro et Kindi Rital (karst et gouffres, mines et postes abandonnés).",
+      "data": {
+        "cle": "esp-dessous-sikdu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Sikdu",
+          "appellation": "Grillon des cavernes"
+        },
+        "taille_dite": "25 cm, pattes arrière hautes",
+        "mondes": [
+          "c1",
+          "c2"
+        ],
+        "bestiaire": "dessous_sikdu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0042",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Rabulo",
+      "summary": "Salamandre aveugle à branchies externes, dont on tire un onguent recherché.",
+      "body": "- Immobile des jours entiers au fond des nappes, vit très longtemps.\n- **Taille** : 30 cm.\n- **Où** : Kindiro (nappes et lacs aveugles).",
+      "data": {
+        "cle": "esp-dessous-rabulo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Rabulo",
+          "appellation": "Protée des nappes"
+        },
+        "taille_dite": "30 cm",
+        "mondes": [
+          "c1"
+        ],
+        "bestiaire": "dessous_rabulo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0043",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Elimba",
+      "summary": "Araignée pâle des voûtes, fine comme un squelette, qui tisse en travers des galeries.",
+      "body": "- Tend ses fils entre les concrétions et guette sous la voûte ; piège par vibration.\n- **Taille** : pattes de 60 cm d'envergure.\n- **Où** : Kindiro et Kindi Rital (puits de jour et racines pendantes, karst et gouffres).",
+      "data": {
+        "cle": "esp-dessous-elimba",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Elimba",
+          "appellation": "Araignée pâle à longues pattes"
+        },
+        "taille_dite": "pattes de 60 cm d'envergure",
+        "mondes": [
+          "c1",
+          "c2"
+        ],
+        "bestiaire": "dessous_elimba",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0044",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Omma",
+      "summary": "Escargot lent dont la coquille porte un jardin de mousse.",
+      "body": "- Broute les films de microbes sur les parois ; la mousse de sa coquille s'accroche à tout ce qui passe.\n- **Taille** : coquille de 40 cm.\n- **Où** : Kindiro et Kinruzu (nappes et lacs aveugles, galeries fossiles et ossuaires).",
+      "data": {
+        "cle": "esp-dessous-omma",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Omma",
+          "appellation": "Escargot moussu"
+        },
+        "taille_dite": "coquille de 40 cm",
+        "mondes": [
+          "c1",
+          "c3"
+        ],
+        "bestiaire": "dessous_omma",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0045",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Tarbul",
+      "summary": "Souche aux racines mobiles, trouvée sous les arbres de la surface qui percent la voûte.",
+      "body": "- Se déplace très lentement vers l'eau et les racines mortes ; mord si on la dérange.\n- **Taille** : 60 cm à 1 m.\n- **Où** : Kindiro et Kinruzu (puits de jour et racines pendantes, forêt de champignons-arbres).",
+      "data": {
+        "cle": "esp-dessous-tarbul",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Tarbul",
+          "appellation": "Souche marcheuse"
+        },
+        "taille_dite": "60 cm à 1 m",
+        "mondes": [
+          "c1",
+          "c3"
+        ],
+        "bestiaire": "dessous_tarbul",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0046",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Gimbul",
+      "summary": "Mangeur de métal des mines, aux antennes plumeuses, qui ruine armes et outils laissés sans garde.",
+      "body": "- Ronge le fer, l'acier et les étais ; attiré par les armes, les lampes et les rails.\n- **Taille** : 40 cm, queue en plumeau.\n- **Où** : Kindiro et Kindi Rital (mines et postes abandonnés, galeries des fondeurs).",
+      "data": {
+        "cle": "esp-dessous-gimbul",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Gimbul",
+          "appellation": "Rongeur de métal"
+        },
+        "taille_dite": "40 cm, queue en plumeau",
+        "mondes": [
+          "c1",
+          "c2"
+        ],
+        "bestiaire": "dessous_gimbul",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0047",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Duvrak",
+      "summary": "Grand quadrupède aveugle à peau plissée et gueule de crocs, prédateur des galeries.",
+      "body": "- Chasse au son et à l'odeur dans la brume des puits ; reste immobile quand il n'entend rien.\n- **Taille** : 2 m de long.\n- **Où** : Kindiro et Kindi Rital (karst et gouffres, failles à fumerolles).",
+      "data": {
+        "cle": "esp-dessous-duvrak",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Duvrak",
+          "appellation": "Chasseur aveugle"
+        },
+        "taille_dite": "2 m de long",
+        "mondes": [
+          "c1",
+          "c2"
+        ],
+        "bestiaire": "dessous_duvrak",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0048",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Korvul",
+      "summary": "Grand insecte fouisseur à mandibules et pinces épineuses qui surgit du sol.",
+      "body": "- Enfoui dans le sol meuble, il saisit ce qui marche au-dessus et l'attire sous terre.\n- **Taille** : 1,8 m.\n- **Où** : Kindiro et Kindi Rital (galeries fossiles et ossuaires, champs de mousses rouges).",
+      "data": {
+        "cle": "esp-dessous-korvul",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Korvul",
+          "appellation": "Fouisseur à pinces"
+        },
+        "taille_dite": "1,8 m",
+        "mondes": [
+          "c1",
+          "c2"
+        ],
+        "bestiaire": "dessous_korvul",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0049",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Haldru",
+      "summary": "Créature griffue accrochée aux racines, gueule ouverte, immobile au-dessus des puits.",
+      "body": "- Pendu aux racines qui percent la voûte, tombe sur le passant puis remonte sa proie.\n- **Taille** : 1,9 m.\n- **Où** : Kindiro (puits de jour et racines pendantes).",
+      "data": {
+        "cle": "esp-dessous-haldru",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Haldru",
+          "appellation": "Pendu aux racines"
+        },
+        "taille_dite": "1,9 m",
+        "mondes": [
+          "c1"
+        ],
+        "bestiaire": "dessous_haldru",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0050",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Mugrel",
+      "summary": "Cloporte géant qui nettoie les galeries fossiles.",
+      "body": "- Grouille sur les os et les cadavres ; se roule en boule sous la menace.\n- **Taille** : 50 cm.\n- **Où** : Kindiro (galeries fossiles et ossuaires).",
+      "data": {
+        "cle": "esp-dessous-mugrel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Mugrel",
+          "appellation": "Rampeur des ossuaires"
+        },
+        "taille_dite": "50 cm",
+        "mondes": [
+          "c1"
+        ],
+        "bestiaire": "dessous_mugrel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0051",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Tesko",
+      "summary": "Bête de somme décolorée par la vie sans soleil, élevée par les mineurs de Kindiro.",
+      "body": "- Docile et prudent, il porte le minerai des mineurs sur des pistes qu'il connaît par cœur.\n- **Taille** : 1,4 m au garrot.\n- **Où** : Kindiro et Kindi Rital (mines et postes abandonnés).",
+      "data": {
+        "cle": "esp-dessous-tesko",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Tesko",
+          "appellation": "Porteur blême"
+        },
+        "taille_dite": "1,4 m au garrot",
+        "mondes": [
+          "c1",
+          "c2"
+        ],
+        "bestiaire": "dessous_tesko"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0052",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ibral",
+      "summary": "Silure géant aveugle des plus grandes nappes de Kindiro.",
+      "body": "- Remonte sous les barques et les passeurs ; prédateur du fond.\n- **Taille** : 4 m.\n- **Où** : Kindiro (nappes et lacs aveugles).",
+      "data": {
+        "cle": "esp-dessous-ibral",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ibral",
+          "appellation": "Silure des nappes"
+        },
+        "taille_dite": "4 m",
+        "mondes": [
+          "c1"
+        ],
+        "bestiaire": "dessous_ibral"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0053",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Vesk",
+      "summary": "Parasite minuscule, vecteur de maladie dans les galeries humides.",
+      "body": "- Tombe de la voûte sur les passants ; transmet la fièvre des cavernes.\n- **Taille** : 5 mm.\n- **Où** : Kindiro, Kindi Rital et Kinruzu (karst et gouffres, mines et postes abandonnés).",
+      "data": {
+        "cle": "esp-dessous-vesk",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Vesk",
+          "appellation": "Tique des voûtes"
+        },
+        "taille_dite": "5 mm",
+        "mondes": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "bestiaire": "dessous_vesk"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0054",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Drumeku",
+      "summary": "Créature géante aux pattes noueuses comme des racines et au corps de fibres et de cornes, au cœur d'une grotte envahie.",
+      "body": "- Haute sur ses pattes de racines, elle patrouille lentement sa caverne et saisit ce qui bouge sous elle.\n- **Taille** : envergure 25 m.\n- **Où** : Kindiro et Kinruzu (puits de jour et racines pendantes, cités de pierre taillée).",
+      "data": {
+        "cle": "esp-dessous-drumeku",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Drumeku",
+          "appellation": "Araignée-racines"
+        },
+        "taille_dite": "envergure 25 m",
+        "mondes": [
+          "c1",
+          "c3"
+        ],
+        "bestiaire": "dessous_drumeku",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0055",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Zulpa",
+      "summary": "Ver luisant dont les colonies forment un ciel de points froids sous les plafonds de basalte.",
+      "body": "- Colonies denses sur les voûtes ; leurs fils piègent moucherons et papillons.\n- **Taille** : 3 cm.\n- **Où** : Kindi Rital et Kinruzu (voûtes aux vers luisants).\n- **Lumière** : bleu-vert.",
+      "data": {
+        "cle": "esp-dessous-zulpa",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Zulpa",
+          "appellation": "Ver luisant des voûtes"
+        },
+        "taille_dite": "3 cm",
+        "mondes": [
+          "c2",
+          "c3"
+        ],
+        "bestiaire": "dessous_zulpa"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0056",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Harutu",
+      "summary": "Salamandre noire à peau fissurée comme une coulée de lave.",
+      "body": "- Chasse les insectes près des tubes tièdes ; ses fissures cutanées luisent quand elle s'excite.\n- **Taille** : 80 cm.\n- **Où** : Kindi Rital (tubes de lave refroidis, failles à fumerolles).\n- **Lumière** : orange.",
+      "data": {
+        "cle": "esp-dessous-harutu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Harutu",
+          "appellation": "Salamandre de basalte"
+        },
+        "taille_dite": "80 cm",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_harutu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0057",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Desmal",
+      "summary": "Mille-pattes cuirassé qui remplit les tubes de lave refroidis.",
+      "body": "- Patrouille les tubes de lave refroidis et se roule en spirale pour assommer.\n- **Taille** : 5 m.\n- **Où** : Kindi Rital (tubes de lave refroidis).",
+      "data": {
+        "cle": "esp-dessous-desmal",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Desmal",
+          "appellation": "Mille-pattes de basalte"
+        },
+        "taille_dite": "5 m",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_desmal"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0058",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Imbala",
+      "summary": "Serpent aveugle de la couleur des mousses rouges.",
+      "body": "- Camouflé dans les mousses rouges, frappe au moindre pas.\n- **Taille** : 2,5 m.\n- **Où** : Kindi Rital (champs de mousses rouges).",
+      "data": {
+        "cle": "esp-dessous-imbala",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Imbala",
+          "appellation": "Serpent des mousses"
+        },
+        "taille_dite": "2,5 m",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_imbala"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0059",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Gorvul",
+      "summary": "Bête de troupeau aveugle, cible des chasseurs aveugles et des nomades du dessous.",
+      "body": "- Troupeaux qui paissent les mousses rouges en suivant les vapeurs tièdes.\n- **Taille** : 1,6 m.\n- **Où** : Kindi Rital (champs de mousses rouges).",
+      "data": {
+        "cle": "esp-dessous-gorvul",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Gorvul",
+          "appellation": "Broutard roux"
+        },
+        "taille_dite": "1,6 m",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_gorvul"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0060",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Soluga",
+      "summary": "Papillon couleur de braise éteinte, aux ailes qui luisent faiblement.",
+      "body": "- Attiré par les lueurs des fumerolles ; ses ailes retiennent la chaleur.\n- **Taille** : envergure 15 cm.\n- **Où** : Kindi Rital (failles à fumerolles).\n- **Lumière** : rouge sombre.",
+      "data": {
+        "cle": "esp-dessous-soluga",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Soluga",
+          "appellation": "Papillon de cendre"
+        },
+        "taille_dite": "envergure 15 cm",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_soluga"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0061",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ardamur",
+      "summary": "Grand lézard sombre, monture des nomades de Kindi Rital.",
+      "body": "- Résiste à la chaleur ; les nomades du dessous l'élèvent pour franchir les tubes.\n- **Taille** : 3,5 m.\n- **Où** : Kindi Rital (tubes de lave refroidis, galeries des fondeurs).",
+      "data": {
+        "cle": "esp-dessous-ardamur",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ardamur",
+          "appellation": "Varan des nomades"
+        },
+        "taille_dite": "3,5 m",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_ardamur"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0062",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Kelzun",
+      "summary": "Ver colossal dont les galeries ouvrent des passages entre Kindi Rital et Kinruzu.",
+      "body": "- Perce le granit et le basalte ; ses galeries relient des mondes que rien d'autre ne relie.\n- **Taille** : 30 m, 3 m de diamètre.\n- **Où** : Kindi Rital et Kinruzu (failles chaudes).",
+      "data": {
+        "cle": "esp-dessous-kelzun",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Kelzun",
+          "appellation": "Ver foreur"
+        },
+        "taille_dite": "30 m, 3 m de diamètre",
+        "mondes": [
+          "c2",
+          "c3"
+        ],
+        "bestiaire": "dessous_kelzun"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0063",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ambrul",
+      "summary": "Petit lézard des failles, dont la vapeur trahit les passages entre les mondes.",
+      "body": "- Respire les gaz des failles chaudes et les rejette en jets de vapeur.\n- **Taille** : 50 cm.\n- **Où** : Kindi Rital et Maldazo (failles chaudes).",
+      "data": {
+        "cle": "esp-dessous-ambrul",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ambrul",
+          "appellation": "Souffleur des fumerolles"
+        },
+        "taille_dite": "50 cm",
+        "mondes": [
+          "c2",
+          "c4"
+        ],
+        "bestiaire": "dessous_ambrul"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0064",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ilmuru",
+      "summary": "Peuple pâle aux grands yeux qui entretient les voûtes luisantes de Kindi Rital.",
+      "body": "- Petit peuple qui soigne les colonies de vers luisants et commerce avec les fondeurs.\n- **Taille** : 1,2 m.\n- **Où** : Kindi Rital (voûtes aux vers luisants, galeries des fondeurs).\n- **Avec la surface** : commerce avec les gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-ilmuru",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "peuple",
+        "nom": {
+          "usage": "Ilmuru",
+          "appellation": "Tisseurs de voûtes"
+        },
+        "taille_dite": "1,2 m",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_ilmuru"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0065",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Pirsik",
+      "summary": "Chauve-souris gris cendre qui vit près des fumerolles.",
+      "body": "- Niche dans les failles chaudes et chasse les papillons de cendre.\n- **Taille** : envergure 60 cm.\n- **Où** : Kindi Rital (failles à fumerolles, tubes de lave refroidis).",
+      "data": {
+        "cle": "esp-dessous-pirsik",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Pirsik",
+          "appellation": "Chauve-souris de cendre"
+        },
+        "taille_dite": "envergure 60 cm",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_pirsik"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0066",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Gurdo",
+      "summary": "Scarabée géant cuirassé à l'œil bleu luisant, qui vit sous les champignons en corniche.",
+      "body": "- Patrouille la forêt fongique, charge ce qui bouge ; son œil unique repère les lueurs.\n- **Taille** : 3 m.\n- **Où** : Kinruzu (forêt de champignons-arbres, brumes et pluies de condensation).\n- **Lumière** : bleu.",
+      "data": {
+        "cle": "esp-dessous-gurdo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Gurdo",
+          "appellation": "Scarabée cuirassé"
+        },
+        "taille_dite": "3 m",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_gurdo",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0067",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Kamberu",
+      "summary": "Champignon marcheur dont le chapeau luit quand il libère ses spores.",
+      "body": "- Champignon quadrupède qui disperse ses spores en marchant ; inoffensif sauf en troupeau.\n- **Taille** : 2 m.\n- **Où** : Kinruzu (forêt de champignons-arbres, marais de spores).\n- **Lumière** : vert pâle.",
+      "data": {
+        "cle": "esp-dessous-kamberu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Kamberu",
+          "appellation": "Marcheur de spores"
+        },
+        "taille_dite": "2 m",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_kamberu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0068",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Rumbo",
+      "summary": "Bête de troupeau blême de Kinruzu, proie des prédateurs de caverne.",
+      "body": "- Troupeaux de bêtes pâles qui paissent les prairies de champignons ras.\n- **Taille** : 1,8 m.\n- **Où** : Kinruzu (prairies pâles).",
+      "data": {
+        "cle": "esp-dessous-rumbo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Rumbo",
+          "appellation": "Pâlebroutard"
+        },
+        "taille_dite": "1,8 m",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_rumbo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0069",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Sharvak",
+      "summary": "Grand félin blême aux yeux immenses, prédateur de caverne.",
+      "body": "- Chasse à l'affût dans les troncs de champignons ; frappe en bondissant.\n- **Taille** : 2 m de long.\n- **Où** : Kinruzu (forêt de champignons-arbres, prairies pâles).",
+      "data": {
+        "cle": "esp-dessous-sharvak",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Sharvak",
+          "appellation": "Lynx pâle"
+        },
+        "taille_dite": "2 m de long",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_sharvak"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0070",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Nuvamel",
+      "summary": "Fourmi dont un champignon prend le contrôle.",
+      "body": "- Colonie dont chaque fourmi porte un champignon qui la dirige jusqu'à la mort.\n- **Taille** : 2 cm.\n- **Où** : Kinruzu (forêt de champignons-arbres).",
+      "data": {
+        "cle": "esp-dessous-nuvamel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Nuvamel",
+          "appellation": "Fourmi-hôte"
+        },
+        "taille_dite": "2 cm",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_nuvamel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0071",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Uvarel",
+      "summary": "Mante recouverte de lichen, qui vit en symbiose avec les champignons-arbres.",
+      "body": "- Symbiote du lichen : elle se fond dans les troncs, qu'elle protège des insectes.\n- **Taille** : 30 cm.\n- **Où** : Kinruzu (forêt de champignons-arbres).",
+      "data": {
+        "cle": "esp-dessous-uvarel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Uvarel",
+          "appellation": "Mante-lichen"
+        },
+        "taille_dite": "30 cm",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_uvarel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0072",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Elmu",
+      "summary": "Petite méduse volante des brumes de Kinruzu.",
+      "body": "- Dérive dans les brumes, retenue par des poches de gaz ; ses tentacules collent aux insectes.\n- **Taille** : 40 cm.\n- **Où** : Kinruzu (brumes et pluies de condensation).\n- **Lumière** : vert pâle.",
+      "data": {
+        "cle": "esp-dessous-elmu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Elmu",
+          "appellation": "Méduse des brumes"
+        },
+        "taille_dite": "40 cm",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_elmu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0073",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ukamba",
+      "summary": "Champignon colossal dont la lumière sert de repère dans Kinruzu.",
+      "body": "- Colosse fongique presque immobile, visible de très loin à sa lumière ; sert de repère aux voyageurs.\n- **Taille** : 90 m.\n- **Où** : Kinruzu (forêt de champignons-arbres).\n- **Lumière** : bleu-vert.\n- **Avec la surface** : indifférent aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-ukamba",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "champignon",
+        "nom": {
+          "usage": "Ukamba",
+          "appellation": "Souverain des spores"
+        },
+        "taille_dite": "90 m",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_ukamba"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0074",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Hirudo",
+      "summary": "Grande sangsue des marais de spores.",
+      "body": "- S'accroche aux bêtes qui viennent boire et se gorge de leur sang.\n- **Taille** : 1,2 m.\n- **Où** : Kinruzu (marais de spores).",
+      "data": {
+        "cle": "esp-dessous-hirudo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Hirudo",
+          "appellation": "Sangsue des marais de spores"
+        },
+        "taille_dite": "1,2 m",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_hirudo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0075",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Nekrobo",
+      "summary": "Coléoptère qui enterre les charognes de Kinruzu.",
+      "body": "- Enterre les cadavres près de ses œufs ; repère l'odeur à distance.\n- **Taille** : 50 cm.\n- **Où** : Kinruzu (marais de spores, forêt de champignons-arbres).",
+      "data": {
+        "cle": "esp-dessous-nekrobo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Nekrobo",
+          "appellation": "Nécrophore géant"
+        },
+        "taille_dite": "50 cm",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_nekrobo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0076",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Eskavu",
+      "summary": "Escargot géant utilisé comme bête de somme par les Hushtumo.",
+      "body": "- Très lent et infatigable ; porte des charges sur le plateau de sa coquille.\n- **Taille** : 3 m avec la coquille.\n- **Où** : Kinruzu (cités de pierre taillée, prairies pâles).",
+      "data": {
+        "cle": "esp-dessous-eskavu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Eskavu",
+          "appellation": "Escargot de charge"
+        },
+        "taille_dite": "3 m avec la coquille",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_eskavu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0077",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Uldamo",
+      "summary": "Peuple à tête de tentacules, dont le roi à la torche garde les avenues noires.",
+      "body": "- Peuple ancien qui règne sur les avenues de marbre ; ses rois portent torche et couronne.\n- **Taille** : 2 m.\n- **Où** : Maldazo (avenues et phares de cristal).\n- **Lumière** : orange.\n- **Avec la surface** : se méfie des gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-uldamo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "peuple",
+        "nom": {
+          "usage": "Uldamo",
+          "appellation": "Rois à tête de tentacules"
+        },
+        "taille_dite": "2 m",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_uldamo",
+        "origine": "image envoyée par l'auteur le 29/11/2026"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0078",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Talivi",
+      "summary": "Gardien articulé de marbre noir, à cœur de cristal.",
+      "body": "- Ancien gardien mécanique qui garde avenues et nécropoles ; ne réagit qu'aux intrus armés.\n- **Taille** : 4 m.\n- **Où** : Maldazo (avenues et phares de cristal, nécropoles).\n- **Lumière** : bleu-blanc.\n- **Avec la surface** : hostile aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-talivi",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "mécanique",
+        "nom": {
+          "usage": "Talivi",
+          "appellation": "Veilleur de marbre"
+        },
+        "taille_dite": "4 m",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_talivi"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0079",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ruvado",
+      "summary": "Petit gardien mécanique quadrupède des ateliers de Maldazo.",
+      "body": "- Patrouille les ateliers éteints, reconnaît les anciens passe-droits.\n- **Taille** : 1,5 m.\n- **Où** : Maldazo (ateliers mécaniques éteints).",
+      "data": {
+        "cle": "esp-dessous-ruvado",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "mécanique",
+        "nom": {
+          "usage": "Ruvado",
+          "appellation": "Chien-rouage"
+        },
+        "taille_dite": "1,5 m",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_ruvado"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0080",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Sebulgo",
+      "summary": "Charognard aux ailes de cuir des cités mortes.",
+      "body": "- Plane au-dessus des nécropoles ; se pose sur les gisants.\n- **Taille** : envergure 4 m.\n- **Où** : Maldazo (nécropoles).",
+      "data": {
+        "cle": "esp-dessous-sebulgo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Sebulgo",
+          "appellation": "Vautour sans plumes"
+        },
+        "taille_dite": "envergure 4 m",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_sebulgo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0081",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Tiverna",
+      "summary": "Petit lézard marbré qui vit sur les façades.",
+      "body": "- Se cache dans les fissures de marbre ; proie des vautours.\n- **Taille** : 25 cm.\n- **Où** : Maldazo (avenues et phares de cristal).",
+      "data": {
+        "cle": "esp-dessous-tiverna",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Tiverna",
+          "appellation": "Lézard des corniches"
+        },
+        "taille_dite": "25 cm",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_tiverna"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0082",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Falimu",
+      "summary": "Phalène dont les ailes capturent la lumière des phares.",
+      "body": "- Nuées attirées par les phares de cristal.\n- **Taille** : 20 cm.\n- **Où** : Maldazo (avenues et phares de cristal).\n- **Lumière** : blanc-bleuté.",
+      "data": {
+        "cle": "esp-dessous-falimu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Falimu",
+          "appellation": "Phalène des phares"
+        },
+        "taille_dite": "20 cm",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_falimu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0083",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Dumarsk",
+      "summary": "Crustacé de pierre qui imite le gravat des ruines.",
+      "body": "- Se fait passer pour des éboulis de marbre et attend qu'on s'assoie.\n- **Taille** : 2 m.\n- **Où** : Maldazo (avenues et phares de cristal, nécropoles).",
+      "data": {
+        "cle": "esp-dessous-dumarsk",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Dumarsk",
+          "appellation": "Faux-gravat"
+        },
+        "taille_dite": "2 m",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_dumarsk"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0084",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Selvoru",
+      "summary": "Fleur sombre aux pétales mobiles des jardins noirs.",
+      "body": "- Se tourne vers le bruit ; ses pétales se referment sur les petits animaux.\n- **Taille** : 50 cm.\n- **Où** : Maldazo (jardins noirs).\n- **Lumière** : violet.",
+      "data": {
+        "cle": "esp-dessous-selvoru",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Selvoru",
+          "appellation": "Fleur-dévoreuse noire"
+        },
+        "taille_dite": "50 cm",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_selvoru"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0085",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Lanuvo",
+      "summary": "Grande raie aveugle des citernes de Maldazo.",
+      "body": "- Glisse au fond des canaux noirs ; sa queue venimeuse défend les citernes.\n- **Taille** : 3 m.\n- **Où** : Maldazo (citernes et canaux noirs).",
+      "data": {
+        "cle": "esp-dessous-lanuvo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Lanuvo",
+          "appellation": "Raie des citernes"
+        },
+        "taille_dite": "3 m",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_lanuvo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0086",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Mundel",
+      "summary": "Grande bête de bât noire, utilisée par les caravanes de la nuit.",
+      "body": "- Bête de somme des caravanes de la nuit ; avance sans lumière.\n- **Taille** : 3 m au garrot.\n- **Où** : Maldazo (avenues et phares de cristal).",
+      "data": {
+        "cle": "esp-dessous-mundel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Mundel",
+          "appellation": "Porteur de nuit"
+        },
+        "taille_dite": "3 m au garrot",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_mundel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0087",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Grivba",
+      "summary": "Grand félin noir qui hante les avenues anciennes.",
+      "body": "- Chasse en couple dans les avenues ; se jette du haut des corniches.\n- **Taille** : 4 m.\n- **Où** : Maldazo (avenues et phares de cristal, jardins noirs).",
+      "data": {
+        "cle": "esp-dessous-grivba",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Grivba",
+          "appellation": "Griffard des avenues"
+        },
+        "taille_dite": "4 m",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_grivba"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0088",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Tulgabu",
+      "summary": "Titan de marbre noir, visible de loin dans l'espace immense de Maldazo.",
+      "body": "- Cité à demi vivante : un titan de marbre dont les gradins forment des quartiers et dont les veines de cristal servent de phares.\n- **Taille** : 200 m.\n- **Où** : Maldazo (avenues et phares de cristal).\n- **Lumière** : bleu-blanc.\n- **Avec la surface** : indifférent aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-tulgabu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "titan",
+        "nom": {
+          "usage": "Tulgabu",
+          "appellation": "Titan de marbre noir"
+        },
+        "taille_dite": "200 m",
+        "mondes": [
+          "c4"
+        ],
+        "bestiaire": "dessous_tulgabu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0089",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ondrabal",
+      "summary": "Cétacé titanesque des mers closes, suivi de loin par les marins du dessous.",
+      "body": "- Remonte pour respirer sous les orages de vapeur ; sa lumière trace des sillages sous l'eau.\n- **Taille** : 80 m.\n- **Où** : Tilmi Bardum (mers closes phosphorescentes).\n- **Lumière** : bleu.\n- **Avec la surface** : indifférent aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-ondrabal",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ondrabal",
+          "appellation": "Léviathan des mers closes"
+        },
+        "taille_dite": "80 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_ondrabal"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0090",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Silvarun",
+      "summary": "Méduse colossale des mers phosphorescentes.",
+      "body": "- Dérive avec les courants, éclaire la mer entière.\n- **Taille** : 15 m.\n- **Où** : Tilmi Bardum (mers closes phosphorescentes).\n- **Lumière** : cyan.",
+      "data": {
+        "cle": "esp-dessous-silvarun",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Silvarun",
+          "appellation": "Méduse-lanterne"
+        },
+        "taille_dite": "15 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_silvarun"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0091",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Nuremo",
+      "summary": "Petit poisson à lanterne, base de la pêche du dessous.",
+      "body": "- Bancs qui suivent les barques ; la lumière sert d'appât.\n- **Taille** : 20 cm.\n- **Où** : Tilmi Bardum (rivages lumineux, mers closes phosphorescentes).\n- **Lumière** : vert.",
+      "data": {
+        "cle": "esp-dessous-nuremo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Nuremo",
+          "appellation": "Poisson-lanterne"
+        },
+        "taille_dite": "20 cm",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_nuremo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0092",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Karmubad",
+      "summary": "Crabe immense couleur de gneiss.",
+      "body": "- Enfoui dans le sable, attend que les barques s'échouent.\n- **Taille** : 4 m.\n- **Où** : Tilmi Bardum (rivages lumineux).",
+      "data": {
+        "cle": "esp-dessous-karmubad",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Karmubad",
+          "appellation": "Crabe-forteresse"
+        },
+        "taille_dite": "4 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_karmubad"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0093",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ildovu",
+      "summary": "Oiseau planeur des mers souterraines.",
+      "body": "- Plane au-dessus des mers closes en suivant les courants chauds ; niche en haut des falaises.\n- **Taille** : envergure 6 m.\n- **Où** : Tilmi Bardum (falaises à nids).",
+      "data": {
+        "cle": "esp-dessous-ildovu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ildovu",
+          "appellation": "Albatros des voûtes"
+        },
+        "taille_dite": "envergure 6 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_ildovu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0094",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Pelmur",
+      "summary": "Oiseau marin dont le ventre brille dans le noir.",
+      "body": "- Colonies de nuit ; les ventres luisants guident les marins.\n- **Taille** : 40 cm.\n- **Où** : Tilmi Bardum (falaises à nids).\n- **Lumière** : vert.",
+      "data": {
+        "cle": "esp-dessous-pelmur",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Pelmur",
+          "appellation": "Pétrel luisant"
+        },
+        "taille_dite": "40 cm",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_pelmur"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0095",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ranubel",
+      "summary": "Grande raie dressée par les Sentiba, qui porte un passager à la surface de la mer close.",
+      "body": "- Docile avec les Sentiba qui la nourrissent ; transporte un passager à la surface de la mer close.\n- **Taille** : 5 m.\n- **Où** : Tilmi Bardum (mers closes phosphorescentes, ports du dessous).",
+      "data": {
+        "cle": "esp-dessous-ranubel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ranubel",
+          "appellation": "Raie de selle"
+        },
+        "taille_dite": "5 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_ranubel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0096",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Urgeval",
+      "summary": "Anguille colossale des orages de vapeur.",
+      "body": "- Chasse sous les orages de vapeur ; décharge dans l'eau.\n- **Taille** : 15 m.\n- **Où** : Tilmi Bardum (orages de vapeur).\n- **Lumière** : blanc-bleu.",
+      "data": {
+        "cle": "esp-dessous-urgeval",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Urgeval",
+          "appellation": "Anguille d'orage"
+        },
+        "taille_dite": "15 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_urgeval"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0097",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Nimilu",
+      "summary": "Crevettes qui éclairent les rivages.",
+      "body": "- Forment des nuées lumineuses qui tapissent les rivages.\n- **Taille** : 2 cm.\n- **Où** : Tilmi Bardum (rivages lumineux).\n- **Lumière** : bleu.",
+      "data": {
+        "cle": "esp-dessous-nimilu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Nimilu",
+          "appellation": "Nuées de crevettes lumineuses"
+        },
+        "taille_dite": "2 cm",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_nimilu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0098",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Garuma",
+      "summary": "Charognard de rivage, qui fouille les poissons échoués et suit les naufragés.",
+      "body": "- Rôde sur les rivages à la recherche de poissons échoués et de naufragés.\n- **Taille** : 1,5 m.\n- **Où** : Tilmi Bardum (rivages lumineux).",
+      "data": {
+        "cle": "esp-dessous-garuma",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Garuma",
+          "appellation": "Hyène de rivage"
+        },
+        "taille_dite": "1,5 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_garuma"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0099",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Remolo",
+      "summary": "Petit poisson à ventouse collé sur les grands animaux marins, dont il mange les parasites.",
+      "body": "- Se colle sur les grands animaux marins, dont il mange les parasites.\n- **Taille** : 30 cm.\n- **Où** : Tilmi Bardum (mers closes phosphorescentes).",
+      "data": {
+        "cle": "esp-dessous-remolo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Remolo",
+          "appellation": "Rémora des grands"
+        },
+        "taille_dite": "30 cm",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_remolo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0100",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Aluvend",
+      "summary": "Algue géante lumineuse qui forme des forêts flottantes au fil des courants des mers closes.",
+      "body": "- Forme des forêts flottantes ; se déplace avec les courants.\n- **Taille** : 10 m.\n- **Où** : Tilmi Bardum (rivages lumineux, mers closes phosphorescentes).\n- **Lumière** : vert.",
+      "data": {
+        "cle": "esp-dessous-aluvend",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Aluvend",
+          "appellation": "Algue-lanterne"
+        },
+        "taille_dite": "10 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_aluvend"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0101",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Bardoni",
+      "summary": "Colosse à tentacules qui garde l'entrée des ports du dessous et saisit les navires sans accord.",
+      "body": "- Veille l'entrée des ports ; saisit les navires sans accord.\n- **Taille** : 25 m.\n- **Où** : Tilmi Bardum (ports du dessous).\n- **Avec la surface** : se méfie des gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-bardoni",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Bardoni",
+          "appellation": "Veilleur des ports"
+        },
+        "taille_dite": "25 m",
+        "mondes": [
+          "c5"
+        ],
+        "bestiaire": "dessous_bardoni"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0102",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Dulbado",
+      "summary": "Titan de magma qui avance au rythme des fleuves de Rabiga, visible de loin dans l'immensité brûlante.",
+      "body": "- Colosse de magma qui avance au rythme des fleuves ; sa chaleur modifie les mondes voisins.\n- **Taille** : 150 m.\n- **Où** : Rabiga (fleuves de magma).\n- **Lumière** : blanc-orange.\n- **Avec la surface** : indifférent aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-dulbado",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "titan",
+        "nom": {
+          "usage": "Dulbado",
+          "appellation": "Cœur-Forge"
+        },
+        "taille_dite": "150 m",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_dulbado"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0103",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Rakoba",
+      "summary": "Grande salamandre incandescente qui longe les fleuves de magma et attend, immobile, ce qui s'en approche.",
+      "body": "- Rampe le long des fleuves de magma et chasse ce qui s'en approche.\n- **Taille** : 25 m.\n- **Où** : Rabiga (fleuves de magma, cheminées et colonnes de pierre).\n- **Lumière** : orange.",
+      "data": {
+        "cle": "esp-dessous-rakoba",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Rakoba",
+          "appellation": "Rampant de braise"
+        },
+        "taille_dite": "25 m",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_rakoba"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0104",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Sendru",
+      "summary": "Petit oiseau couleur de cendre qui plane au-dessus du magma et dont le plumage rougeoie par endroits.",
+      "body": "- Plane au-dessus du magma et attrape les insectes.\n- **Taille** : 30 cm.\n- **Où** : Rabiga (fleuves de magma).\n- **Lumière** : orange.",
+      "data": {
+        "cle": "esp-dessous-sendru",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Sendru",
+          "appellation": "Oiseau de braise"
+        },
+        "taille_dite": "30 cm",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_sendru"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0105",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Gelavol",
+      "summary": "Scarabée aux élytres de gemme qui ronge les cristaux des géodes ; sa carapace sert aux joailliers du dessous.",
+      "body": "- Ronge les cristaux des géodes.\n- **Taille** : 20 cm.\n- **Où** : Rabiga (géodes incandescentes).\n- **Lumière** : rouge.",
+      "data": {
+        "cle": "esp-dessous-gelavol",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Gelavol",
+          "appellation": "Scarabée de géode"
+        },
+        "taille_dite": "20 cm",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_gelavol"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0106",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Vurmal",
+      "summary": "Ver cuirassé enfoui sous le verre volcanique, qui surgit sous les pas dans les plaines d'obsidienne.",
+      "body": "- Enfoui sous le verre volcanique ; surgit sous les pas.\n- **Taille** : 6 m.\n- **Où** : Rabiga (plaines d'obsidienne).",
+      "data": {
+        "cle": "esp-dessous-vurmal",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Vurmal",
+          "appellation": "Ver d'obsidienne"
+        },
+        "taille_dite": "6 m",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_vurmal"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0107",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Orkazu",
+      "summary": "Colosse d'obsidienne dont la peau vitreuse renvoie la lumière des forges qu'il garde.",
+      "body": "- Garde les forges ; sa peau de verre renvoie la lumière.\n- **Taille** : 5 m.\n- **Où** : Rabiga (forges profondes, cheminées et colonnes de pierre).\n- **Avec la surface** : hostile aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-orkazu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "colosse d'obsidienne",
+        "nom": {
+          "usage": "Orkazu",
+          "appellation": "Sentinelle d'obsidienne"
+        },
+        "taille_dite": "5 m",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_orkazu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0108",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Dolbarak",
+      "summary": "Grande bête de trait au pelage de cendre, qui tire les chariots de minerai des Kremev.",
+      "body": "- Tire les chariots des Kremev.\n- **Taille** : 3 m.\n- **Où** : Rabiga (forges profondes).\n- **Lumière** : rouge faible.",
+      "data": {
+        "cle": "esp-dessous-dolbarak",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Dolbarak",
+          "appellation": "Buffle de braise"
+        },
+        "taille_dite": "3 m",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_dolbarak"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0109",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Skolum",
+      "summary": "Petit rongeur des forges qui fouille les tas de scories et ronge le métal tiède.",
+      "body": "- Fouille les tas de scories.\n- **Taille** : 30 cm.\n- **Où** : Rabiga (forges profondes).",
+      "data": {
+        "cle": "esp-dessous-skolum",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Skolum",
+          "appellation": "Rongeur de scories"
+        },
+        "taille_dite": "30 cm",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_skolum"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0110",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Turnabo",
+      "summary": "Grand loup au pelage vitreux, qui chasse en meute sur les plaines de verre noir.",
+      "body": "- Chasse en meute sur les plaines de verre.\n- **Taille** : 2 m.\n- **Où** : Rabiga (plaines d'obsidienne).",
+      "data": {
+        "cle": "esp-dessous-turnabo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Turnabo",
+          "appellation": "Loup d'obsidienne"
+        },
+        "taille_dite": "2 m",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_turnabo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0111",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ebarun",
+      "summary": "Buisson de cristal incandescent qui pousse dans les géodes et rayonne de chaleur.",
+      "body": "- Pousse dans les géodes ; émet de la chaleur.\n- **Taille** : 50 cm.\n- **Où** : Rabiga (géodes incandescentes).\n- **Lumière** : rouge-doré.",
+      "data": {
+        "cle": "esp-dessous-ebarun",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Ebarun",
+          "appellation": "Buisson-braise"
+        },
+        "taille_dite": "50 cm",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_ebarun"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0112",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Vilgusu",
+      "summary": "Anguille qui nage dans les fleuves de magma, dont les écailles luisent comme du métal chauffé.",
+      "body": "- Nage dans les fleuves de magma.\n- **Taille** : 4 m.\n- **Où** : Rabiga (fleuves de magma).\n- **Lumière** : orange.",
+      "data": {
+        "cle": "esp-dessous-vilgusu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Vilgusu",
+          "appellation": "Anguille ignée"
+        },
+        "taille_dite": "4 m",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_vilgusu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0113",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Sertim",
+      "summary": "Petit cristal vivant qui s'attache aux Kremev et leur permet de supporter la chaleur des forges profondes.",
+      "body": "- S'attache aux Kremev, qui supportent ainsi la chaleur.\n- **Taille** : 20 cm.\n- **Où** : Rabiga (forges profondes).\n- **Lumière** : rouge.",
+      "data": {
+        "cle": "esp-dessous-sertim",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "cristal vivant",
+        "nom": {
+          "usage": "Sertim",
+          "appellation": "Sertisseur"
+        },
+        "taille_dite": "20 cm",
+        "mondes": [
+          "c6"
+        ],
+        "bestiaire": "dessous_sertim"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0114",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Aruvandi",
+      "summary": "Peuple isolé depuis les premiers âges, qui a gardé ses secrets dans le monde intérieur de Kindi Gudal.",
+      "body": "- Peuple isolé depuis les premiers âges, qui a gardé ses secrets.\n- **Taille** : 1,8 m.\n- **Où** : Kindi Gudal (plaines claires, forêts claires sous la voûte).\n- **Avec la surface** : n'a jamais rencontré les gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-aruvandi",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "peuple",
+        "nom": {
+          "usage": "Aruvandi",
+          "appellation": "Peuple des premiers âges"
+        },
+        "taille_dite": "1,8 m",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_aruvandi"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0115",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Orlu",
+      "summary": "Grand herbivore de plaine claire, qui vit en troupeaux et sert de monture aux Aruvandi.",
+      "body": "- Troupeaux sur les plaines claires ; monture des Aruvandi.\n- **Taille** : 3 m.\n- **Où** : Kindi Gudal (plaines claires).",
+      "data": {
+        "cle": "esp-dessous-orlu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Orlu",
+          "appellation": "Grand brouteur"
+        },
+        "taille_dite": "3 m",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_orlu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0116",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Prisma",
+      "summary": "Petit oiseau aux plumes irisées qui chante à l'aube du ciel de cristal.",
+      "body": "- Chante à l'aube du ciel de cristal.\n- **Taille** : 20 cm.\n- **Où** : Kindi Gudal (forêts claires sous la voûte).\n- **Lumière** : irisé.",
+      "data": {
+        "cle": "esp-dessous-prisma",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Prisma",
+          "appellation": "Oiseau-prisme"
+        },
+        "taille_dite": "20 cm",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_prisma"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0117",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ebdal",
+      "summary": "Prédateur à yeux de verre qui chasse les grands brouteurs aux lisières des forêts claires.",
+      "body": "- Chasse les brouteurs aux lisières.\n- **Taille** : 2,5 m.\n- **Où** : Kindi Gudal (forêts claires sous la voûte).",
+      "data": {
+        "cle": "esp-dessous-ebdal",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ebdal",
+          "appellation": "Chasseur des clairières"
+        },
+        "taille_dite": "2,5 m",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_ebdal"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0118",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Veldu",
+      "summary": "Créature volante colossale qui dérive lentement sous la voûte de cristal, voile transparente tendue au courant.",
+      "body": "- Dérive sous la voûte de cristal.\n- **Taille** : 40 m.\n- **Où** : Kindi Gudal (ciel de cristal).\n- **Lumière** : blanc.",
+      "data": {
+        "cle": "esp-dessous-veldu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Veldu",
+          "appellation": "Voilier de cristal"
+        },
+        "taille_dite": "40 m",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_veldu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0119",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Orrahel",
+      "summary": "Gardien colossal de cristal qui veille sur la descente vers Kindi Gudal, le monde intérieur secret.",
+      "body": "- Garde l'accès à Kindi Gudal.\n- **Taille** : 18 m.\n- **Où** : Kindi Gudal (descentes entre les mondes, hautes roches).\n- **Lumière** : blanc.\n- **Avec la surface** : hostile aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-orrahel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "colosse de cristal",
+        "nom": {
+          "usage": "Orrahel",
+          "appellation": "Sentinelle des origines"
+        },
+        "taille_dite": "18 m",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_orrahel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0120",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Mirafel",
+      "summary": "Fougère aux frondes réfléchissantes qui se tourne vers la lumière du ciel de cristal.",
+      "body": "- Se tourne vers la lumière.\n- **Taille** : 5 m.\n- **Où** : Kindi Gudal (forêts claires sous la voûte).\n- **Lumière** : reflets.",
+      "data": {
+        "cle": "esp-dessous-mirafel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "plante",
+        "nom": {
+          "usage": "Mirafel",
+          "appellation": "Fougère-miroir"
+        },
+        "taille_dite": "5 m",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_mirafel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0121",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Lumarel",
+      "summary": "Poisson aux écailles-prismes des lacs clairs de Kindi Gudal.",
+      "body": "- Nage dans les lacs clairs.\n- **Taille** : 30 cm.\n- **Où** : Kindi Gudal (lacs intimes).\n- **Lumière** : irisé.",
+      "data": {
+        "cle": "esp-dessous-lumarel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Lumarel",
+          "appellation": "Carpe-prisme"
+        },
+        "taille_dite": "30 cm",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_lumarel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0122",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Eladu",
+      "summary": "Petit cristal vivant qui se lie à un Aruvandi pour la vie et éclaire son compagnon.",
+      "body": "- Se lie à un Aruvandi pour la vie.\n- **Taille** : 15 cm.\n- **Où** : Kindi Gudal (plaines claires).\n- **Lumière** : blanc.\n- **Avec la surface** : n'a jamais rencontré les gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-eladu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "cristal vivant",
+        "nom": {
+          "usage": "Eladu",
+          "appellation": "Compagnon de cristal"
+        },
+        "taille_dite": "15 cm",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_eladu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0123",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Orbumandu",
+      "summary": "Colosse dormant sous les hautes roches, une montagne vivante.",
+      "body": "- Dort sous les hautes roches ; une montagne vivante.\n- **Taille** : 300 m.\n- **Où** : Kindi Gudal (hautes roches).\n- **Avec la surface** : n'a jamais rencontré les gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-orbumandu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "titan",
+        "nom": {
+          "usage": "Orbumandu",
+          "appellation": "Aïeul de roche"
+        },
+        "taille_dite": "300 m",
+        "mondes": [
+          "c7"
+        ],
+        "bestiaire": "dessous_orbumandu",
+        "ligne_rouge": [
+          "Jamais confondu avec Vey'thar sans l'accord de l'auteur."
+        ]
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0124",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Tavelu",
+      "summary": "Grand planeur à membranes qui descend de gouffre en gouffre en suivant les courants d'air.",
+      "body": "- Plane de gouffre en gouffre.\n- **Taille** : envergure 5 m.\n- **Où** : Kindiro, Kindi Rital et Kinruzu (gouffres verticaux).",
+      "data": {
+        "cle": "esp-dessous-tavelu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Tavelu",
+          "appellation": "Planeur des gouffres"
+        },
+        "taille_dite": "envergure 5 m",
+        "mondes": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "bestiaire": "dessous_tavelu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0125",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Karusel",
+      "summary": "Araignée grimpeuse des failles, qui franchit les gouffres sur ses câbles de soie.",
+      "body": "- Grimpe les failles et les câbles de soie.\n- **Taille** : 2 m.\n- **Où** : Kindi Rital, Kinruzu, Maldazo et Tilmi Bardum (failles chaudes).",
+      "data": {
+        "cle": "esp-dessous-karusel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Karusel",
+          "appellation": "Araignée de faille"
+        },
+        "taille_dite": "2 m",
+        "mondes": [
+          "c2",
+          "c3",
+          "c4",
+          "c5"
+        ],
+        "bestiaire": "dessous_karusel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0126",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Filanzo",
+      "summary": "Grande araignée des gouffres, qui tend des câbles de soie en travers du vide et guette ce qui s'y prend.",
+      "body": "- Tisse des câbles en travers des gouffres.\n- **Taille** : 8 m.\n- **Où** : Kindiro, Kindi Rital et Kinruzu (gouffres verticaux).",
+      "data": {
+        "cle": "esp-dessous-filanzo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Filanzo",
+          "appellation": "Tisseur de câbles"
+        },
+        "taille_dite": "8 m",
+        "mondes": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "bestiaire": "dessous_filanzo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0127",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Lanuvel",
+      "summary": "Sphère gazeuse luisante qui descend les gouffres à la faveur des courants d'air ; sert de repère aux voyageurs.",
+      "body": "- Descend les gouffres à la faveur des courants d'air.\n- **Taille** : 30 cm.\n- **Où** : Kindiro, Kindi Rital, Kinruzu, Maldazo et Tilmi Bardum (gouffres verticaux).\n- **Lumière** : jaune.",
+      "data": {
+        "cle": "esp-dessous-lanuvel",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Lanuvel",
+          "appellation": "Lanterne des gouffres"
+        },
+        "taille_dite": "30 cm",
+        "mondes": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5"
+        ],
+        "bestiaire": "dessous_lanuvel"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0128",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Zarelu",
+      "summary": "Colonie minuscule qui remplit les failles d'une poussière vivante et sert de nourriture à presque tout ce qui rampe.",
+      "body": "- Remplit les failles de poussière.\n- **Taille** : 2 mm.\n- **Où** : Kindi Rital, Kinruzu et Maldazo (failles chaudes).",
+      "data": {
+        "cle": "esp-dessous-zarelu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Zarelu",
+          "appellation": "Colonie des failles"
+        },
+        "taille_dite": "2 mm",
+        "mondes": [
+          "c2",
+          "c3",
+          "c4"
+        ],
+        "bestiaire": "dessous_zarelu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0129",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Kiluvi",
+      "summary": "Peuple gris des galeries fossiles, qui veille sur les ossuaires de Kindiro.",
+      "body": "- Petit peuple discret qui vit dans les puits de jour et les galeries fossiles ; lit les os et garde la mémoire des morts.\n- **Taille** : 1,1 m.\n- **Où** : Kindiro (puits de jour et racines pendantes, galeries fossiles et ossuaires).\n- **Avec la surface** : se méfie des gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-kiluvi",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "peuple",
+        "nom": {
+          "usage": "Kiluvi",
+          "appellation": "Veilleurs des puits"
+        },
+        "taille_dite": "1,1 m",
+        "mondes": [
+          "c1"
+        ],
+        "bestiaire": "dessous_kiluvi"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0130",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Tomburo",
+      "summary": "Petit primate des mines, voleur d'outils et de lampes.",
+      "body": "- Vole et manie les lampes et les outils des mineurs ; sait ouvrir une caisse, se fait comprendre par gestes.\n- **Taille** : 80 cm.\n- **Où** : Kindiro (mines et postes abandonnés).\n- **Avec la surface** : se méfie des gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-tomburo",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Tomburo",
+          "appellation": "Brandeur de lampes"
+        },
+        "taille_dite": "80 cm",
+        "mondes": [
+          "c1"
+        ],
+        "bestiaire": "dessous_tomburo"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0131",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ilbadu",
+      "summary": "Amphibie colossale et aveugle, mémoire vivante des nappes de Kindiro.",
+      "body": "- Protée colossal vieux de millénaires, presque immobile au fond des plus grandes nappes ; les poissons et les protées de la nappe lui sont liés.\n- **Taille** : 30 m.\n- **Où** : Kindiro (nappes et lacs aveugles).\n- **Avec la surface** : indifférent aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-ilbadu",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ilbadu",
+          "appellation": "Aïeule des nappes"
+        },
+        "taille_dite": "30 m",
+        "mondes": [
+          "c1"
+        ],
+        "bestiaire": "dessous_ilbadu"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0132",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Daruga",
+      "summary": "Oiseau noir des fonderies, qui échange des objets avec les gens.",
+      "body": "- Apprend aux fondeurs à le payer en éclats de métal ; fait tomber des objets pour les faire ouvrir.\n- **Taille** : 40 cm.\n- **Où** : Kindi Rital (galeries des fondeurs).\n- **Avec la surface** : indifférent aux gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-daruga",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Daruga",
+          "appellation": "Corbeau des fonderies"
+        },
+        "taille_dite": "40 cm",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_daruga"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0133",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Lumbaru",
+      "summary": "Ensemble de colonies lumineuses qui forme un esprit de voûte.",
+      "body": "- Réseau de colonies de vers luisants sur toute une voûte, qui réagit comme un seul corps et garde la trace des passages.\n- **Taille** : 20 m de réseau.\n- **Où** : Kindi Rital (voûtes aux vers luisants).\n- **Lumière** : bleu-vert.\n- **Avec la surface** : n'a jamais rencontré les gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-lumbaru",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Lumbaru",
+          "appellation": "Voix des voûtes"
+        },
+        "taille_dite": "20 m de réseau",
+        "mondes": [
+          "c2"
+        ],
+        "bestiaire": "dessous_lumbaru"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
+    },
+    {
+      "id": "esp-0134",
+      "created_at": "2026-12-23T15:10:00.000Z",
+      "type": "espece",
+      "slug": null,
+      "status": "canon",
+      "disclosure": "restreint",
+      "name": "Ibulesi",
+      "summary": "Araignées à langage de signes, dont les cordes nouées guident les voyageurs.",
+      "body": "- Communiquent par des figures de fils et de gestes ; conservent les chemins des brumes sur des cordes nouées.\n- **Taille** : 1,6 m.\n- **Où** : Kinruzu (cités de pierre taillée, brumes et pluies de condensation).\n- **Avec la surface** : n'a jamais rencontré les gens de la surface.",
+      "data": {
+        "cle": "esp-dessous-ibulesi",
+        "statut": "validé",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "texte": "Toutes, sauf les trois doublons",
+          "demande": "dacb127d5"
+        },
+        "regne": "animal",
+        "nom": {
+          "usage": "Ibulesi",
+          "appellation": "Tisseuses de signes"
+        },
+        "taille_dite": "1,6 m",
+        "mondes": [
+          "c3"
+        ],
+        "bestiaire": "dessous_ibulesi"
+      },
+      "updated_at": "2026-12-23T15:10:00.000Z"
     }
   ],
   "facts": [
@@ -347172,6 +350542,2241 @@
       "data": {
         "statut": "validé",
         "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9988",
+      "rel_type": "a-ne-pas-confondre-avec",
+      "from_id": "lie-3637",
+      "to_id": "lie-1076",
+      "start_year": null,
+      "end_year": null,
+      "label": "l'Oumbrakh est une autre dimension",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9989",
+      "rel_type": "a-ne-pas-confondre-avec",
+      "from_id": "lie-3637",
+      "to_id": "que-0011",
+      "start_year": null,
+      "end_year": null,
+      "label": "aucun lien : le mystère du Panghor reste entier",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9990",
+      "rel_type": "situe-dans",
+      "from_id": "lie-3638",
+      "to_id": "lie-3637",
+      "start_year": null,
+      "end_year": null,
+      "label": "monde 1 sur sept",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9991",
+      "rel_type": "situe-dans",
+      "from_id": "lie-3639",
+      "to_id": "lie-3637",
+      "start_year": null,
+      "end_year": null,
+      "label": "monde 2 sur sept",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9992",
+      "rel_type": "lie-a",
+      "from_id": "lie-3638",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "on descend de l’un à l’autre",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9993",
+      "rel_type": "situe-dans",
+      "from_id": "lie-3640",
+      "to_id": "lie-3637",
+      "start_year": null,
+      "end_year": null,
+      "label": "monde 3 sur sept",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9994",
+      "rel_type": "lie-a",
+      "from_id": "lie-3639",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "on descend de l’un à l’autre",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9995",
+      "rel_type": "situe-dans",
+      "from_id": "lie-3641",
+      "to_id": "lie-3637",
+      "start_year": null,
+      "end_year": null,
+      "label": "monde 4 sur sept",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9996",
+      "rel_type": "lie-a",
+      "from_id": "lie-3640",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "on descend de l’un à l’autre",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9997",
+      "rel_type": "situe-dans",
+      "from_id": "lie-3642",
+      "to_id": "lie-3637",
+      "start_year": null,
+      "end_year": null,
+      "label": "monde 5 sur sept",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9998",
+      "rel_type": "lie-a",
+      "from_id": "lie-3641",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "on descend de l’un à l’autre",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-9999",
+      "rel_type": "situe-dans",
+      "from_id": "lie-3643",
+      "to_id": "lie-3637",
+      "start_year": null,
+      "end_year": null,
+      "label": "monde 6 sur sept",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10000",
+      "rel_type": "lie-a",
+      "from_id": "lie-3642",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "on descend de l’un à l’autre",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10001",
+      "rel_type": "situe-dans",
+      "from_id": "lie-3644",
+      "to_id": "lie-3637",
+      "start_year": null,
+      "end_year": null,
+      "label": "monde 7 sur sept",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10002",
+      "rel_type": "lie-a",
+      "from_id": "lie-3643",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "on descend de l’un à l’autre",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10003",
+      "rel_type": "lie-a",
+      "from_id": "esp-0039",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10004",
+      "rel_type": "lie-a",
+      "from_id": "esp-0039",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10005",
+      "rel_type": "lie-a",
+      "from_id": "esp-0040",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10006",
+      "rel_type": "lie-a",
+      "from_id": "esp-0041",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10007",
+      "rel_type": "lie-a",
+      "from_id": "esp-0041",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10008",
+      "rel_type": "lie-a",
+      "from_id": "esp-0042",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10009",
+      "rel_type": "lie-a",
+      "from_id": "esp-0043",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10010",
+      "rel_type": "lie-a",
+      "from_id": "esp-0043",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10011",
+      "rel_type": "lie-a",
+      "from_id": "esp-0044",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10012",
+      "rel_type": "lie-a",
+      "from_id": "esp-0044",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10013",
+      "rel_type": "lie-a",
+      "from_id": "esp-0045",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10014",
+      "rel_type": "lie-a",
+      "from_id": "esp-0045",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10015",
+      "rel_type": "lie-a",
+      "from_id": "esp-0046",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10016",
+      "rel_type": "lie-a",
+      "from_id": "esp-0046",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10017",
+      "rel_type": "lie-a",
+      "from_id": "esp-0047",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10018",
+      "rel_type": "lie-a",
+      "from_id": "esp-0047",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10019",
+      "rel_type": "lie-a",
+      "from_id": "esp-0048",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10020",
+      "rel_type": "lie-a",
+      "from_id": "esp-0048",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10021",
+      "rel_type": "lie-a",
+      "from_id": "esp-0049",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10022",
+      "rel_type": "lie-a",
+      "from_id": "esp-0050",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10023",
+      "rel_type": "lie-a",
+      "from_id": "esp-0051",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10024",
+      "rel_type": "lie-a",
+      "from_id": "esp-0051",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10025",
+      "rel_type": "lie-a",
+      "from_id": "esp-0052",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10026",
+      "rel_type": "lie-a",
+      "from_id": "esp-0053",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10027",
+      "rel_type": "lie-a",
+      "from_id": "esp-0053",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10028",
+      "rel_type": "lie-a",
+      "from_id": "esp-0053",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10029",
+      "rel_type": "lie-a",
+      "from_id": "esp-0054",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10030",
+      "rel_type": "lie-a",
+      "from_id": "esp-0054",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10031",
+      "rel_type": "lie-a",
+      "from_id": "esp-0055",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10032",
+      "rel_type": "lie-a",
+      "from_id": "esp-0055",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10033",
+      "rel_type": "lie-a",
+      "from_id": "esp-0056",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10034",
+      "rel_type": "lie-a",
+      "from_id": "esp-0057",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10035",
+      "rel_type": "lie-a",
+      "from_id": "esp-0058",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10036",
+      "rel_type": "lie-a",
+      "from_id": "esp-0059",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10037",
+      "rel_type": "lie-a",
+      "from_id": "esp-0060",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10038",
+      "rel_type": "lie-a",
+      "from_id": "esp-0061",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10039",
+      "rel_type": "lie-a",
+      "from_id": "esp-0062",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10040",
+      "rel_type": "lie-a",
+      "from_id": "esp-0062",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10041",
+      "rel_type": "lie-a",
+      "from_id": "esp-0063",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10042",
+      "rel_type": "lie-a",
+      "from_id": "esp-0063",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10043",
+      "rel_type": "lie-a",
+      "from_id": "esp-0064",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10044",
+      "rel_type": "lie-a",
+      "from_id": "esp-0065",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10045",
+      "rel_type": "lie-a",
+      "from_id": "esp-0066",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10046",
+      "rel_type": "lie-a",
+      "from_id": "esp-0067",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10047",
+      "rel_type": "lie-a",
+      "from_id": "esp-0068",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10048",
+      "rel_type": "lie-a",
+      "from_id": "esp-0069",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10049",
+      "rel_type": "lie-a",
+      "from_id": "esp-0070",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10050",
+      "rel_type": "lie-a",
+      "from_id": "esp-0071",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10051",
+      "rel_type": "lie-a",
+      "from_id": "esp-0072",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10052",
+      "rel_type": "lie-a",
+      "from_id": "esp-0073",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10053",
+      "rel_type": "lie-a",
+      "from_id": "esp-0074",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10054",
+      "rel_type": "lie-a",
+      "from_id": "esp-0075",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10055",
+      "rel_type": "lie-a",
+      "from_id": "esp-0076",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10056",
+      "rel_type": "lie-a",
+      "from_id": "esp-0077",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10057",
+      "rel_type": "lie-a",
+      "from_id": "esp-0078",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10058",
+      "rel_type": "lie-a",
+      "from_id": "esp-0079",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10059",
+      "rel_type": "lie-a",
+      "from_id": "esp-0080",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10060",
+      "rel_type": "lie-a",
+      "from_id": "esp-0081",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10061",
+      "rel_type": "lie-a",
+      "from_id": "esp-0082",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10062",
+      "rel_type": "lie-a",
+      "from_id": "esp-0083",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10063",
+      "rel_type": "lie-a",
+      "from_id": "esp-0084",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10064",
+      "rel_type": "lie-a",
+      "from_id": "esp-0085",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10065",
+      "rel_type": "lie-a",
+      "from_id": "esp-0086",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10066",
+      "rel_type": "lie-a",
+      "from_id": "esp-0087",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10067",
+      "rel_type": "lie-a",
+      "from_id": "esp-0088",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10068",
+      "rel_type": "lie-a",
+      "from_id": "esp-0089",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10069",
+      "rel_type": "lie-a",
+      "from_id": "esp-0090",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10070",
+      "rel_type": "lie-a",
+      "from_id": "esp-0091",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10071",
+      "rel_type": "lie-a",
+      "from_id": "esp-0092",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10072",
+      "rel_type": "lie-a",
+      "from_id": "esp-0093",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10073",
+      "rel_type": "lie-a",
+      "from_id": "esp-0094",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10074",
+      "rel_type": "lie-a",
+      "from_id": "esp-0095",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10075",
+      "rel_type": "lie-a",
+      "from_id": "esp-0096",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10076",
+      "rel_type": "lie-a",
+      "from_id": "esp-0097",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10077",
+      "rel_type": "lie-a",
+      "from_id": "esp-0098",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10078",
+      "rel_type": "lie-a",
+      "from_id": "esp-0099",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10079",
+      "rel_type": "lie-a",
+      "from_id": "esp-0100",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10080",
+      "rel_type": "lie-a",
+      "from_id": "esp-0101",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10081",
+      "rel_type": "lie-a",
+      "from_id": "esp-0102",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10082",
+      "rel_type": "lie-a",
+      "from_id": "esp-0103",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10083",
+      "rel_type": "lie-a",
+      "from_id": "esp-0104",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10084",
+      "rel_type": "lie-a",
+      "from_id": "esp-0105",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10085",
+      "rel_type": "lie-a",
+      "from_id": "esp-0106",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10086",
+      "rel_type": "lie-a",
+      "from_id": "esp-0107",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10087",
+      "rel_type": "lie-a",
+      "from_id": "esp-0108",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10088",
+      "rel_type": "lie-a",
+      "from_id": "esp-0109",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10089",
+      "rel_type": "lie-a",
+      "from_id": "esp-0110",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10090",
+      "rel_type": "lie-a",
+      "from_id": "esp-0111",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10091",
+      "rel_type": "lie-a",
+      "from_id": "esp-0112",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10092",
+      "rel_type": "lie-a",
+      "from_id": "esp-0113",
+      "to_id": "lie-3643",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10093",
+      "rel_type": "lie-a",
+      "from_id": "esp-0114",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10094",
+      "rel_type": "lie-a",
+      "from_id": "esp-0115",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10095",
+      "rel_type": "lie-a",
+      "from_id": "esp-0116",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10096",
+      "rel_type": "lie-a",
+      "from_id": "esp-0117",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10097",
+      "rel_type": "lie-a",
+      "from_id": "esp-0118",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10098",
+      "rel_type": "lie-a",
+      "from_id": "esp-0119",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10099",
+      "rel_type": "lie-a",
+      "from_id": "esp-0120",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10100",
+      "rel_type": "lie-a",
+      "from_id": "esp-0121",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10101",
+      "rel_type": "lie-a",
+      "from_id": "esp-0122",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10102",
+      "rel_type": "lie-a",
+      "from_id": "esp-0123",
+      "to_id": "lie-3644",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10103",
+      "rel_type": "lie-a",
+      "from_id": "esp-0124",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10104",
+      "rel_type": "lie-a",
+      "from_id": "esp-0124",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10105",
+      "rel_type": "lie-a",
+      "from_id": "esp-0124",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10106",
+      "rel_type": "lie-a",
+      "from_id": "esp-0125",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10107",
+      "rel_type": "lie-a",
+      "from_id": "esp-0125",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10108",
+      "rel_type": "lie-a",
+      "from_id": "esp-0125",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10109",
+      "rel_type": "lie-a",
+      "from_id": "esp-0125",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10110",
+      "rel_type": "lie-a",
+      "from_id": "esp-0126",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10111",
+      "rel_type": "lie-a",
+      "from_id": "esp-0126",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10112",
+      "rel_type": "lie-a",
+      "from_id": "esp-0126",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10113",
+      "rel_type": "lie-a",
+      "from_id": "esp-0127",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10114",
+      "rel_type": "lie-a",
+      "from_id": "esp-0127",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10115",
+      "rel_type": "lie-a",
+      "from_id": "esp-0127",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10116",
+      "rel_type": "lie-a",
+      "from_id": "esp-0127",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10117",
+      "rel_type": "lie-a",
+      "from_id": "esp-0127",
+      "to_id": "lie-3642",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10118",
+      "rel_type": "lie-a",
+      "from_id": "esp-0128",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10119",
+      "rel_type": "lie-a",
+      "from_id": "esp-0128",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10120",
+      "rel_type": "lie-a",
+      "from_id": "esp-0128",
+      "to_id": "lie-3641",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10121",
+      "rel_type": "lie-a",
+      "from_id": "esp-0129",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10122",
+      "rel_type": "lie-a",
+      "from_id": "esp-0130",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10123",
+      "rel_type": "lie-a",
+      "from_id": "esp-0131",
+      "to_id": "lie-3638",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10124",
+      "rel_type": "lie-a",
+      "from_id": "esp-0132",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10125",
+      "rel_type": "lie-a",
+      "from_id": "esp-0133",
+      "to_id": "lie-3639",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10126",
+      "rel_type": "lie-a",
+      "from_id": "esp-0134",
+      "to_id": "lie-3640",
+      "start_year": null,
+      "end_year": null,
+      "label": "y vit",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10127",
+      "rel_type": "lie-a",
+      "from_id": "esp-0064",
+      "to_id": "esp-0055",
+      "start_year": null,
+      "end_year": null,
+      "label": "soigne ses colonies",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10128",
+      "rel_type": "lie-a",
+      "from_id": "esp-0133",
+      "to_id": "esp-0055",
+      "start_year": null,
+      "end_year": null,
+      "label": "est fait de ses colonies",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10129",
+      "rel_type": "lie-a",
+      "from_id": "esp-0065",
+      "to_id": "esp-0060",
+      "start_year": null,
+      "end_year": null,
+      "label": "la chasse",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10130",
+      "rel_type": "lie-a",
+      "from_id": "esp-0080",
+      "to_id": "esp-0081",
+      "start_year": null,
+      "end_year": null,
+      "label": "la chasse",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10131",
+      "rel_type": "lie-a",
+      "from_id": "esp-0122",
+      "to_id": "esp-0114",
+      "start_year": null,
+      "end_year": null,
+      "label": "se lie à l'un d'eux pour la vie",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10132",
+      "rel_type": "lie-a",
+      "from_id": "esp-0115",
+      "to_id": "esp-0114",
+      "start_year": null,
+      "end_year": null,
+      "label": "leur sert de monture",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10133",
+      "rel_type": "lie-a",
+      "from_id": "esp-0117",
+      "to_id": "esp-0115",
+      "start_year": null,
+      "end_year": null,
+      "label": "le chasse aux lisières",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10134",
+      "rel_type": "lie-a",
+      "from_id": "esp-0131",
+      "to_id": "esp-0040",
+      "start_year": null,
+      "end_year": null,
+      "label": "vit avec lui dans les nappes",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10135",
+      "rel_type": "lie-a",
+      "from_id": "esp-0131",
+      "to_id": "esp-0042",
+      "start_year": null,
+      "end_year": null,
+      "label": "vit avec lui dans les nappes",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10136",
+      "rel_type": "a-ne-pas-confondre-avec",
+      "from_id": "esp-0123",
+      "to_id": "ter-0041",
+      "start_year": null,
+      "end_year": null,
+      "label": "deux dormeurs distincts",
+      "data": {
+        "statut": "validé",
+        "demande": "dacb127d5"
       },
       "source_id": null,
       "status": "canon"
