@@ -593,8 +593,8 @@ async function vueFiche(id) {
     } catch { /* pas d'arbre : silencieux */ }
   }
 
-  // Mystères : ce que l'Atrium sait (data.verite), que les livres ne disent jamais
-  const verite = e.type === 'question' && e.data && e.data.verite;
+  // Ce que l'Atrium sait (data.verite) et que les livres ne disent jamais : les mystères, les peuples cachés
+  const verite = e.data && e.data.verite;
   if (verite && verite.texte) {
     const pan = h('div', { class: 'panneau verite' },
       h('div', { class: 'etiquette groupe-rel', text: 'La vérité de l’Atrium — les livres ne la disent jamais' }));
