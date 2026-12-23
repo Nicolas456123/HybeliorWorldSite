@@ -2,7 +2,7 @@
   "_meta": {
     "generatedFrom": "data/timeline-names.json + Canon mystères/romans",
     "generatedAt": "2026-07-17T00:00:00.000Z",
-    "updated_at": "2026-12-23T16:00:00.000Z",
+    "updated_at": "2026-12-23T17:00:00.000Z",
     "derniere_fusion": "raccord livres↔Atrium du 2026-09-23"
   },
   "entities": [
@@ -176131,6 +176131,55 @@
         "regime": "jeunes Sonne-loin, Meulins"
       },
       "updated_at": "2026-12-23T16:00:00.000Z"
+    },
+    {
+      "id": "esp-0165",
+      "type": "espece",
+      "name": "Les Sohrevi",
+      "summary": "Peuple humain qui s'est dénoué de la trame vers 600 av.A et n'a connu ni l'Arrachement ni la Grande Nuit. Très en avance sur le reste du monde, presque absent de lui, il l'observe et ne s'en mêle pas.",
+      "body": "## D'où ils viennent\n\n- Vers 600 av.A, une communauté de théoriciens du Lien, établie loin des grands empires, mesure la charge que les vivants accrochent à la trame et comprend qu'elle finira par céder.\n- Elle ne convainc personne, ou n'essaie pas vraiment. Elle dénoue sa propre terre et apprend à ancrer sa magie en elle-même et dans la matière qu'elle travaille.\n- À l'An 0, il ne se passe rien chez eux.\n\n## Leur avance\n\n- **Aucune rupture** : ils n'ont pas eu de Grande Nuit. Leurs bibliothèques, leurs ateliers et leurs maîtres transmettent depuis plus de dix mille ans.\n- **Une magie sans marée** : elle ne monte ni ne baisse avec la trame. Elle se mesure, se répète et s'enseigne ; un étranger la prendrait pour de la mécanique.\n- **Ce qu'elle permet** : des lignes de lumière gravées dans la pierre, de l'eau tenue en rideaux, des portes qui reconnaissent une voix, une médecine qui allonge la vie de plusieurs siècles, des machines qui marchent sans Porteurs.\n- **Leur nombre** : quelques dizaines de milliers. Ils ne conquièrent pas.\n\n## Pourquoi on ne les atteint pas\n\n- Un Délié paie sa force de sa présence au monde. Eux ont payé ce prix à l'échelle d'un peuple et d'une terre.\n- On longe leur côte sans la voir. Les cartes dérivent à son approche et les navires repartent sans savoir qu'ils ont tourné. Sa position n'est pas fixée.\n- Seuls l'entrevoient ceux qui entendent encore. Les autres ne voient que la mer.\n\n## Pourquoi ils ne se mêlent pas\n\n- **Le danger** : un long séjour dans le monde lié les renoue peu à peu. Celui qui reste trop longtemps dehors redevient du monde et ne peut plus rentrer.\n- **La faute** : se montrer, ce serait devoir répondre de leur silence.\n- **Leur façon d'agir**, très rare : un seul émissaire, une seule phrase, ou un objet laissé sur une table.\n\n## Ce qu'on voit\n\n- **Leurs bâtiments** : des monolithes de pierre noire polie, de grands pans inclinés, des escaliers sans rampe, beaucoup de vide ; des lignes de lumière cuivrée dans la pierre, des rideaux d'eau qui tombent sans éclabousser, quelques plantes choisies.\n- **Les gens** : de longues capes sombres, la tête nue ou un casque lisse, des gestes lents, peu de mots, ni ornement ni bannière.\n\n## Dans le jeu\n\n- Ils ne sont pas jouables et rien ne change pour Ryndor.\n- Des traces d'abord : un éclat de pierre où brille une ligne qui ne s'éteint pas, une rumeur de port, un navire revenu avec trois jours en moins.\n- Plus tard, une rencontre avec un émissaire, ou avec un Sohrevi renoué qui ne peut plus rentrer chez lui.",
+      "data": {
+        "cle": "esp-sohrevi",
+        "statut": "proposée",
+        "validation": {
+          "date": "2026-12-23",
+          "par": "auteur",
+          "portee": "le nom seul",
+          "texte": "le nom me va très bien",
+          "demande": "dbb3f5694"
+        },
+        "regne": "peuple",
+        "nom": {
+          "usage": "Sohrevi",
+          "pluriel": "Sohrevi"
+        },
+        "periode": {
+          "debut": -600,
+          "fin": 10200,
+          "confiance": "moyenne",
+          "methode": "proposition",
+          "indice": "proposition du 20/12/2026 : le dénouement vers 600 av.A, le peuple existe toujours"
+        },
+        "verite": {
+          "statut": "proposée",
+          "date": "2026-12-23",
+          "disclosure": "auteur",
+          "texte": "Ils savaient, et ils se sont tus. Quatre siècles avant qu'Iveth ne lise la « pression croissante » dans les résidus des morts, les Sohrevi avaient mesuré la même charge, plus tôt et plus juste. Ils savaient que la trame céderait ; ils ne savaient ni quand, ni comment, ni par qui. Ils sont partis sans prévenir. Dix millions de personnes sont mortes à l'An 0, et leur culture s'est bâtie sur ce silence.\nLeur angle mort tient à leur départ. Ils n'étaient plus dans la trame quand elle s'est déchirée : ils ignorent ce qui s'est passé au sommet, ce qu'est le fond et ce qu'est la voix qui naît. Ce qu'ils avaient lu ne touche qu'une des quatre causes de l'Arrachement, le poids ; le terme, le consentement du fond et le lâcher leur échappent. Aucun mystère protégé n'est tranché par eux.\nLe Troisième Coup les met en danger. La trame se retisse et remonte jusqu'à eux. Ils peuvent se renouer, donc redevenir vulnérables, ou s'enfoncer dans l'absence jusqu'à disparaître. Ils ne se sont pas accordés sur le choix. Pour la première fois, quelques-uns sortent, et ils regardent de près les Enfants aux Yeux Blancs.",
+          "strates": [
+            "La coupure : les Sohrevi se sont dénoués six siècles avant l'Étudiant, mais personne ne l'a su. Pour le monde, c'est toujours son geste qui a montré qu'un nœud se coupe (que-0002).",
+            "Le Fléau : il tirait les Tisses par leur fil. Les Sohrevi n'en avaient plus ; il ne les a pas touchés (que-0005).",
+            "Les cités volantes : les sept sont tombées. La terre des Sohrevi n'en était pas une et ne vole pas.",
+            "Les Déliés : les Sohrevi ne prouvent ni n'écartent l'hypothèse des « ancrages du monde » (con-0032), qui reste ouverte.",
+            "Le huitième : rien ne les relie à la pierre de Rukhsar (« Nous étions huit »). L'identité de l'oublié reste entière (que-0034)."
+          ],
+          "ligne_rouge": "Aucun narrateur ne nomme les Sohrevi, ne situe leur terre ni n'explique leurs traces. Aucun ne dit qu'un peuple avait senti venir l'Arrachement : ce serait dire qu'il était dû (que-0001). Si un émissaire parle un jour, il ne donne ni cause, ni heure, ni nom pour la voix."
+        }
+      },
+      "slug": null,
+      "status": "canon",
+      "disclosure": "auteur",
+      "created_at": "2026-12-23T17:00:00.000Z",
+      "updated_at": "2026-12-23T17:00:00.000Z"
     }
   ],
   "facts": [
@@ -229427,6 +229476,31 @@
       "disclosure": "public",
       "created_at": "2026-11-01T18:16:53.804Z",
       "updated_at": "2026-11-01T18:16:53.804Z"
+    },
+    {
+      "id": "fac-1775",
+      "fact_type": "evenement",
+      "subject_id": "esp-0165",
+      "object_id": null,
+      "start_year": -600,
+      "start_precision": "estimation",
+      "start_circa": 1,
+      "end_year": null,
+      "end_precision": null,
+      "end_circa": 0,
+      "era_id": "era3_lien_empires",
+      "seq": 0,
+      "label": "Les Sohrevi dénouent leur terre de la trame",
+      "detail": null,
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
+      },
+      "source_id": null,
+      "status": "canon",
+      "disclosure": "auteur",
+      "created_at": "2026-12-23T17:00:00.000Z",
+      "updated_at": "2026-12-23T17:00:00.000Z"
     }
   ],
   "relations": [
@@ -355063,6 +355137,126 @@
       "data": {
         "statut": "validé",
         "demande": "d8d6ba7a6"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10207",
+      "rel_type": "lie-a",
+      "from_id": "esp-0165",
+      "to_id": "con-0005",
+      "start_year": null,
+      "end_year": null,
+      "label": "s'en est dénoué vers 600 av.A",
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10208",
+      "rel_type": "lie-a",
+      "from_id": "esp-0165",
+      "to_id": "con-0015",
+      "start_year": null,
+      "end_year": null,
+      "label": "le même prix, payé par tout un peuple",
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10209",
+      "rel_type": "lie-a",
+      "from_id": "esp-0165",
+      "to_id": "evt-0015",
+      "start_year": null,
+      "end_year": null,
+      "label": "l'avait senti venir et s'est tu ; n'en a rien subi",
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10210",
+      "rel_type": "lie-a",
+      "from_id": "esp-0165",
+      "to_id": "con-0153",
+      "start_year": null,
+      "end_year": null,
+      "label": "la trame qui se retisse remonte jusqu’à eux",
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10211",
+      "rel_type": "lie-a",
+      "from_id": "esp-0165",
+      "to_id": "ter-0017",
+      "start_year": null,
+      "end_year": null,
+      "label": "les observe de près",
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10212",
+      "rel_type": "a-ne-pas-confondre-avec",
+      "from_id": "esp-0165",
+      "to_id": "lie-0011",
+      "start_year": null,
+      "end_year": null,
+      "label": "autre île de brume et de pierre noire, sur les cartes et habitée par d'autres",
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10213",
+      "rel_type": "a-ne-pas-confondre-avec",
+      "from_id": "esp-0165",
+      "to_id": "pol-0118",
+      "start_year": null,
+      "end_year": null,
+      "label": "peuple disparu de Cestra, sans rapport établi",
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
+      },
+      "source_id": null,
+      "status": "canon"
+    },
+    {
+      "id": "lnk-10214",
+      "rel_type": "a-ne-pas-confondre-avec",
+      "from_id": "esp-0165",
+      "to_id": "obj-0094",
+      "start_year": null,
+      "end_year": null,
+      "label": "rien ne les relie au « huitième »",
+      "data": {
+        "statut": "proposée",
+        "demande": "dbb3f5694"
       },
       "source_id": null,
       "status": "canon"
